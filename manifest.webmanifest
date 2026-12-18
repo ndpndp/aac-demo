@@ -1,0 +1,17 @@
+{
+  "name": "AAC Lớp Em – Thẻ hình giao tiếp",
+  "short_name": "AAC Lớp Em",
+  "description": "Thẻ hình giao tiếp cho lớp giáo dục đặc biệt.",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6f3ee",
+  "theme_color": "#2a6f77",
+  "icons": [
+    { "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "img/icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
