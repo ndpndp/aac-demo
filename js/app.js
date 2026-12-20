@@ -15,6 +15,7 @@ import { storySetup, storyPlay } from './views/story.js';
 import { calendarSetup, calendarPlay } from './views/calendar.js';
 import { conceptSetup, conceptPlay } from './views/concepts.js';
 import { talkSetup, talkPlay } from './views/talk.js';
+import { lessonsView, lessonsPlay } from './views/lessons.js';
 import { libraryView } from './views/library.js';
 import { printView } from './views/print.js';
 import { settingsView } from './views/settings.js';
@@ -39,6 +40,8 @@ const ROUTES = {
   'sentence/play': { view: (r) => talkPlay(r, 'sentence'), child: true },
   'ald': { title: 'Bảng từ giao tiếp', view: (r) => talkSetup(r, 'ald') },
   'ald/play': { view: (r) => talkPlay(r, 'ald'), child: true },
+  'lessons': { title: 'Bài tập ngôn ngữ và tư duy', view: lessonsView },
+  'lessons/play': { view: lessonsPlay, child: true },
   'library': { title: 'Thư viện thẻ', view: libraryView },
   'print': { title: 'In thẻ', view: printView },
   'settings': { title: 'Cài đặt', view: settingsView },

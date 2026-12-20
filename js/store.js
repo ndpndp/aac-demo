@@ -43,6 +43,15 @@ export function setTool(name, value) {
   write('tool.' + name, value);
 }
 
+// Kết quả các buổi tập ở mục Bài tập: { [số bài]: [{ d, step, part, total, self }] }
+// self = số câu bé tự làm đúng (không cần app chỉ). Giữ 60 buổi gần nhất mỗi bài.
+export function getProgress() { return read('lessons.progress', {}); }
+export function addProgress(n, entry) {
+  const p = getProgress();
+  p[n] = [...(p[n] || []), { d: Date.now(), ...entry }].slice(-60);
+  write('lessons.progress', p);
+}
+
 function read(key, fallback) {
   try { const v = localStorage.getItem(LS + key); return v ? JSON.parse(v) : fallback; }
   catch { return fallback; }

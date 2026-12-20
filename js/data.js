@@ -11,6 +11,10 @@ export const CATEGORIES = [
   { id: 'sukien',    name: 'Ngày đặc biệt', color: '#d4880f' },
   { id: 'camxuc',    name: 'Cảm xúc',      color: '#e05a9a' },
   { id: 'thuoctinh', name: 'Màu, số, vị trí', color: '#1f9e9a' },
+  { id: 'convat',    name: 'Con vật',      color: '#689f38' },
+  { id: 'dovat',     name: 'Đồ vật',       color: '#546e7a' },
+  { id: 'cothe',     name: 'Cơ thể',       color: '#c2185b' },
+  // Nhóm "Thẻ của cô" phải đứng cuối (catById dùng nhóm cuối khi không tìm thấy nhóm)
   { id: 'rieng',     name: 'Thẻ của cô',   color: '#6b7280' },
 ];
 
@@ -109,6 +113,41 @@ export const BUILTIN_CARDS = [
   img('tren', 'ở trên', 'thuoctinh'), img('duoi', 'ở dưới', 'thuoctinh'),
   img('trong', 'ở trong', 'thuoctinh'), img('ngoai', 'ở ngoài', 'thuoctinh'),
   img('nhieu', 'nhiều', 'thuoctinh'), img('it', 'ít', 'thuoctinh'),
+  img('nong', 'nóng', 'thuoctinh'), img('lanh', 'lạnh', 'thuoctinh'),
+  img('thom', 'thơm', 'thuoctinh'), img('hoi-thoi', 'hôi', 'thuoctinh'),
+
+  // Thẻ dùng cho mục Bài tập ngôn ngữ và tư duy
+  // Thời gian
+  img('buoi-trua', 'buổi trưa', 'sinhhoat'), img('buoi-toi', 'buổi tối', 'sinhhoat'),
+  // Con vật
+  img('con-cho', 'con chó', 'convat'), img('con-meo', 'con mèo', 'convat'),
+  img('con-ca', 'con cá', 'convat'), img('con-ga', 'con gà', 'convat'),
+  img('con-chim', 'con chim', 'convat'), img('con-voi', 'con voi', 'convat'),
+  img('con-heo', 'con heo', 'convat'), img('con-vit', 'con vịt', 'convat'),
+  // Đồ vật: nhà bếp
+  img('cai-chao', 'cái chảo', 'dovat'), img('cai-noi', 'cái nồi', 'dovat'),
+  img('cai-muong', 'cái muỗng', 'dovat'), img('doi-dua', 'đôi đũa', 'dovat'),
+  img('cai-dia', 'cái đĩa', 'dovat'), img('cai-ly', 'cái ly', 'dovat'),
+  // Đồ vật: phòng tắm
+  img('bon-tam', 'bồn tắm', 'dovat'), img('bon-cau', 'bồn cầu', 'dovat'),
+  img('ban-chai', 'bàn chải', 'dovat'), img('xa-phong', 'xà phòng', 'dovat'),
+  img('voi-sen', 'vòi sen', 'dovat'), img('giay-ve-sinh', 'giấy vệ sinh', 'dovat'),
+  // Đồ vật: phòng ngủ, phòng khách
+  img('cai-giuong', 'cái giường', 'dovat'), img('dong-ho-bao-thuc', 'đồng hồ báo thức', 'dovat'),
+  img('ti-vi', 'ti vi', 'dovat'), img('ghe-sofa', 'ghế sofa', 'dovat'),
+  img('chau-cay', 'chậu cây', 'dovat'), img('dien-thoai', 'điện thoại', 'dovat'),
+  // Đồ vật khác, quần áo
+  img('cai-keo', 'cái kéo', 'dovat'), img('but-chi', 'bút chì', 'dovat'),
+  img('quyen-sach', 'quyển sách', 'dovat'), img('to-bao', 'tờ báo', 'dovat'),
+  img('cai-chuong', 'cái chuông', 'dovat'), img('may-bay', 'máy bay', 'dovat'),
+  img('bong-hoa', 'bông hoa', 'dovat'), img('thung-rac', 'thùng rác', 'dovat'),
+  img('cau-vong', 'cầu vồng', 'dovat'), img('nuoc-trai-cay', 'nước trái cây', 'an'),
+  img('cai-ao', 'cái áo', 'dovat'), img('cai-quan', 'cái quần', 'dovat'),
+  img('cai-vay', 'cái váy', 'dovat'), img('cai-non', 'cái nón', 'dovat'),
+  img('doi-giay', 'đôi giày', 'dovat'),
+  // Cơ thể, giác quan
+  img('mat', 'mắt', 'cothe'), img('tai', 'tai', 'cothe'), img('mui', 'mũi', 'cothe'),
+  img('ngui', 'ngửi', 'tu'),
 ];
 
 // Bộ mặc định cho từng công cụ khi mở lần đầu
@@ -171,6 +210,8 @@ export const DEFAULTS = {
   calendar: { events: [], schoolDays: true },
   concept: { concept: 'tren-duoi', step: 1 },
   print: { ids: ['toi-muon', 'xich-du', 'cau-tuot', 'thoi-bong-bong', 'xep-khoi', 'banh-ngot', 'trai-cay', 'nuoc-uong'], size: 5, labels: true, border: true },
+  // Bài tập ngôn ngữ và tư duy: bước đang học, phần học, cách chơi của từng bài (theo số bài)
+  lessons: { step: {}, part: {}, mode: {}, nOpts: 3, ghost: true },
   ald: {
     ids: ['toi', 'muon', 'uong', 'an', 'nua', 'thich', 'nhai', 'ngon', 'khong', 'giup', 'khac', 'doi', 'xong', 'cai-gi', 'cua-toi', 'di', 'choi-tu', 'dung'],
   },

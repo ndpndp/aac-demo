@@ -12,6 +12,7 @@ export const FEATURES = {
   'sentence': false,    // Thanh câu "Tôi muốn"
   'concepts': true,     // Học khái niệm
   'ald': true,          // Bảng từ giao tiếp
+  'lessons': true,      // Bài tập phát triển ngôn ngữ và tư duy
   'library': false,     // Thư viện thẻ
   'print': false,       // In thẻ
   'guide': false,       // Hướng dẫn

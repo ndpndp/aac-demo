@@ -14,6 +14,7 @@ const TOOLS = [
   { href: '#/concepts', icon: '🧩', name: 'Học khái niệm', desc: 'Trên – dưới, trong – ngoài, to – nhỏ, nhiều – ít, vui – buồn.' },
   { href: '#/ald', icon: '🗣️', name: 'Bảng từ giao tiếp', desc: 'Các từ chính: muốn, nữa, giúp, không, xong…' },
 ];
+const LESSONS_TILE = { href: '#/lessons', icon: '📚', name: 'Bài tập ngôn ngữ và tư duy', desc: '17 bài: từ vựng, phân loại, công dụng đồ vật, ghép câu.' };
 const TEACHER = [
   { href: '#/guide', icon: '🧭', name: 'Hướng dẫn', desc: 'Chọn công cụ hợp với bé, cài app, khoá máy.' },
   { href: '#/library', icon: '🖼️', name: 'Thư viện thẻ', desc: 'Thêm ảnh chụp, đổi tên, ghi âm giọng cô.' },
@@ -44,6 +45,8 @@ export function homeView(root) {
       h('li', h('b', '3'), 'Bấm ', h('strong', '“Cho cháu dùng”'))),
     h('h2.section', '🧒 Công cụ cho bé'),
     h('div.tiles', TOOLS.filter((t) => isOn(t.href)).map(tile)),
+    isOn(LESSONS_TILE.href) && h('h2.section', '📚 Bài tập phát triển ngôn ngữ và tư duy'),
+    isOn(LESSONS_TILE.href) && h('div.tiles', tile(LESSONS_TILE)),
     h('h2.section', '👩‍🏫 Dành cho cô'),
     h('div.tiles.small', TEACHER.filter((t) => isOn(t.href)).map(tile)),
     h('p.foot', 'Dựa theo sổ tay “AAC cho lớp học” (nhóm PAAC, 2014). Dữ liệu chỉ lưu trên máy này.'),
