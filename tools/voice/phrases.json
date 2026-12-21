@@ -508,6 +508,14 @@
   "text": "tiệm cắt tóc"
  },
  {
+  "key": "con đường",
+  "text": "con đường"
+ },
+ {
+  "key": "dưới nước",
+  "text": "dưới nước"
+ },
+ {
   "key": "mở vòi nước",
   "text": "mở vòi nước"
  },
@@ -662,6 +670,18 @@
  {
   "key": "bình tĩnh lại",
   "text": "bình tĩnh lại"
+ },
+ {
+  "key": "đói",
+  "text": "đói"
+ },
+ {
+  "key": "khát",
+  "text": "khát"
+ },
+ {
+  "key": "bẩn",
+  "text": "bẩn"
  },
  {
   "key": "màu đỏ",
@@ -946,6 +966,14 @@
  {
   "key": "mũi",
   "text": "mũi"
+ },
+ {
+  "key": "đầu",
+  "text": "đầu"
+ },
+ {
+  "key": "chân",
+  "text": "chân"
  },
  {
   "key": "ngửi",
@@ -2180,6 +2208,798 @@
   "text": "Điện thoại để ở phòng khách"
  },
  {
+  "key": "em bé đang ăn cơm ở nhà",
+  "text": "Em bé đang ăn cơm ở nhà"
+ },
+ {
+  "key": "ai đang ăn cơm",
+  "text": "Ai đang ăn cơm?"
+ },
+ {
+  "key": "em bé đang làm gì",
+  "text": "Em bé đang làm gì?"
+ },
+ {
+  "key": "em bé đang ăn gì",
+  "text": "Em bé đang ăn gì?"
+ },
+ {
+  "key": "em bé đang ăn cơm ở đâu",
+  "text": "Em bé đang ăn cơm ở đâu?"
+ },
+ {
+  "key": "mẹ đang nấu ăn ở nhà",
+  "text": "Mẹ đang nấu ăn ở nhà"
+ },
+ {
+  "key": "ai đang nấu ăn",
+  "text": "Ai đang nấu ăn?"
+ },
+ {
+  "key": "mẹ đang làm gì",
+  "text": "Mẹ đang làm gì?"
+ },
+ {
+  "key": "mẹ đang nấu ăn ở đâu",
+  "text": "Mẹ đang nấu ăn ở đâu?"
+ },
+ {
+  "key": "bạn đang chơi bóng ở công viên",
+  "text": "Bạn đang chơi bóng ở công viên"
+ },
+ {
+  "key": "ai đang chơi bóng",
+  "text": "Ai đang chơi bóng?"
+ },
+ {
+  "key": "bạn đang làm gì",
+  "text": "Bạn đang làm gì?"
+ },
+ {
+  "key": "bạn đang chơi gì",
+  "text": "Bạn đang chơi gì?"
+ },
+ {
+  "key": "bạn đang chơi bóng ở đâu",
+  "text": "Bạn đang chơi bóng ở đâu?"
+ },
+ {
+  "key": "bạn",
+  "text": "bạn"
+ },
+ {
+  "key": "bóng",
+  "text": "bóng"
+ },
+ {
+  "key": "ở công viên",
+  "text": "ở công viên"
+ },
+ {
+  "key": "cô giáo đang đọc truyện ở trường",
+  "text": "Cô giáo đang đọc truyện ở trường"
+ },
+ {
+  "key": "ai đang đọc truyện",
+  "text": "Ai đang đọc truyện?"
+ },
+ {
+  "key": "cô giáo đang làm gì",
+  "text": "Cô giáo đang làm gì?"
+ },
+ {
+  "key": "cô giáo đang đọc gì",
+  "text": "Cô giáo đang đọc gì?"
+ },
+ {
+  "key": "cô giáo đang đọc truyện ở đâu",
+  "text": "Cô giáo đang đọc truyện ở đâu?"
+ },
+ {
+  "key": "đọc",
+  "text": "đọc"
+ },
+ {
+  "key": "truyện",
+  "text": "truyện"
+ },
+ {
+  "key": "ở trường",
+  "text": "ở trường"
+ },
+ {
+  "key": "ông đang đọc báo ở nhà",
+  "text": "Ông đang đọc báo ở nhà"
+ },
+ {
+  "key": "ai đang đọc báo",
+  "text": "Ai đang đọc báo?"
+ },
+ {
+  "key": "ông đang làm gì",
+  "text": "Ông đang làm gì?"
+ },
+ {
+  "key": "ông đang đọc gì",
+  "text": "Ông đang đọc gì?"
+ },
+ {
+  "key": "ông đang đọc báo ở đâu",
+  "text": "Ông đang đọc báo ở đâu?"
+ },
+ {
+  "key": "báo",
+  "text": "báo"
+ },
+ {
+  "key": "chị đang vẽ bông hoa ở trường",
+  "text": "Chị đang vẽ bông hoa ở trường"
+ },
+ {
+  "key": "ai đang vẽ bông hoa",
+  "text": "Ai đang vẽ bông hoa?"
+ },
+ {
+  "key": "chị đang làm gì",
+  "text": "Chị đang làm gì?"
+ },
+ {
+  "key": "chị đang vẽ gì",
+  "text": "Chị đang vẽ gì?"
+ },
+ {
+  "key": "chị đang vẽ bông hoa ở đâu",
+  "text": "Chị đang vẽ bông hoa ở đâu?"
+ },
+ {
+  "key": "em bé đang ngủ trên giường",
+  "text": "Em bé đang ngủ trên giường"
+ },
+ {
+  "key": "ai đang ngủ",
+  "text": "Ai đang ngủ?"
+ },
+ {
+  "key": "em bé đang ngủ ở đâu",
+  "text": "Em bé đang ngủ ở đâu?"
+ },
+ {
+  "key": "trên giường",
+  "text": "trên giường"
+ },
+ {
+  "key": "ba đang bơi ở biển",
+  "text": "Ba đang bơi ở biển"
+ },
+ {
+  "key": "ai đang bơi",
+  "text": "Ai đang bơi?"
+ },
+ {
+  "key": "ba đang làm gì",
+  "text": "Ba đang làm gì?"
+ },
+ {
+  "key": "ba đang bơi ở đâu",
+  "text": "Ba đang bơi ở đâu?"
+ },
+ {
+  "key": "ở biển",
+  "text": "ở biển"
+ },
+ {
+  "key": "anh đang đạp xe ở công viên",
+  "text": "Anh đang đạp xe ở công viên"
+ },
+ {
+  "key": "ai đang đạp xe",
+  "text": "Ai đang đạp xe?"
+ },
+ {
+  "key": "anh đang làm gì",
+  "text": "Anh đang làm gì?"
+ },
+ {
+  "key": "anh đang đạp xe ở đâu",
+  "text": "Anh đang đạp xe ở đâu?"
+ },
+ {
+  "key": "bạn đang uống sữa ở trường",
+  "text": "Bạn đang uống sữa ở trường"
+ },
+ {
+  "key": "ai đang uống sữa",
+  "text": "Ai đang uống sữa?"
+ },
+ {
+  "key": "bạn đang uống gì",
+  "text": "Bạn đang uống gì?"
+ },
+ {
+  "key": "bạn đang uống sữa ở đâu",
+  "text": "Bạn đang uống sữa ở đâu?"
+ },
+ {
+  "key": "tại sao bạn ăn cơm",
+  "text": "Tại sao bạn ăn cơm?"
+ },
+ {
+  "key": "bạn ăn cơm vì bạn đói",
+  "text": "Bạn ăn cơm vì bạn đói"
+ },
+ {
+  "key": "vì bạn đói",
+  "text": "Vì bạn đói"
+ },
+ {
+  "key": "ăn cơm",
+  "text": "ăn cơm"
+ },
+ {
+  "key": "tại sao bạn uống nước",
+  "text": "Tại sao bạn uống nước?"
+ },
+ {
+  "key": "bạn uống nước vì bạn khát",
+  "text": "Bạn uống nước vì bạn khát"
+ },
+ {
+  "key": "vì bạn khát",
+  "text": "Vì bạn khát"
+ },
+ {
+  "key": "uống nước",
+  "text": "uống nước"
+ },
+ {
+  "key": "tại sao bạn đi ngủ",
+  "text": "Tại sao bạn đi ngủ?"
+ },
+ {
+  "key": "bạn đi ngủ vì bạn buồn ngủ",
+  "text": "Bạn đi ngủ vì bạn buồn ngủ"
+ },
+ {
+  "key": "vì bạn buồn ngủ",
+  "text": "Vì bạn buồn ngủ"
+ },
+ {
+  "key": "tại sao bạn đi khám bệnh",
+  "text": "Tại sao bạn đi khám bệnh?"
+ },
+ {
+  "key": "bạn đi khám bệnh vì bạn bị đau",
+  "text": "Bạn đi khám bệnh vì bạn bị đau"
+ },
+ {
+  "key": "vì bạn bị đau",
+  "text": "Vì bạn bị đau"
+ },
+ {
+  "key": "đi khám bệnh",
+  "text": "đi khám bệnh"
+ },
+ {
+  "key": "bị đau",
+  "text": "bị đau"
+ },
+ {
+  "key": "tại sao bạn rửa tay",
+  "text": "Tại sao bạn rửa tay?"
+ },
+ {
+  "key": "bạn rửa tay vì tay bạn bẩn",
+  "text": "Bạn rửa tay vì tay bạn bẩn"
+ },
+ {
+  "key": "vì tay bạn bẩn",
+  "text": "Vì tay bạn bẩn"
+ },
+ {
+  "key": "tay bẩn",
+  "text": "tay bẩn"
+ },
+ {
+  "key": "quả chuối",
+  "text": "quả chuối"
+ },
+ {
+  "key": "đây là cái gì",
+  "text": "Đây là cái gì?"
+ },
+ {
+  "key": "quả chuối màu gì",
+  "text": "Quả chuối màu gì?"
+ },
+ {
+  "key": "quả chuối to hay nhỏ",
+  "text": "Quả chuối to hay nhỏ?"
+ },
+ {
+  "key": "quả chuối dùng để làm gì",
+  "text": "Quả chuối dùng để làm gì?"
+ },
+ {
+  "key": "đây là quả chuối",
+  "text": "Đây là quả chuối."
+ },
+ {
+  "key": "quả chuối màu vàng",
+  "text": "Quả chuối màu vàng."
+ },
+ {
+  "key": "quả chuối nhỏ",
+  "text": "Quả chuối nhỏ."
+ },
+ {
+  "key": "quả chuối dùng để ăn",
+  "text": "Quả chuối dùng để ăn."
+ },
+ {
+  "key": "cây bút chì",
+  "text": "cây bút chì"
+ },
+ {
+  "key": "cây bút chì màu gì",
+  "text": "Cây bút chì màu gì?"
+ },
+ {
+  "key": "cây bút chì to hay nhỏ",
+  "text": "Cây bút chì to hay nhỏ?"
+ },
+ {
+  "key": "cây bút chì dùng để làm gì",
+  "text": "Cây bút chì dùng để làm gì?"
+ },
+ {
+  "key": "đây là cây bút chì",
+  "text": "Đây là cây bút chì."
+ },
+ {
+  "key": "cây bút chì màu vàng",
+  "text": "Cây bút chì màu vàng."
+ },
+ {
+  "key": "cây bút chì nhỏ",
+  "text": "Cây bút chì nhỏ."
+ },
+ {
+  "key": "cây bút chì dùng để viết",
+  "text": "Cây bút chì dùng để viết."
+ },
+ {
+  "key": "xe đồ chơi màu gì",
+  "text": "Xe đồ chơi màu gì?"
+ },
+ {
+  "key": "xe đồ chơi to hay nhỏ",
+  "text": "Xe đồ chơi to hay nhỏ?"
+ },
+ {
+  "key": "xe đồ chơi dùng để làm gì",
+  "text": "Xe đồ chơi dùng để làm gì?"
+ },
+ {
+  "key": "đây là xe đồ chơi",
+  "text": "Đây là xe đồ chơi."
+ },
+ {
+  "key": "xe đồ chơi màu đỏ",
+  "text": "Xe đồ chơi màu đỏ."
+ },
+ {
+  "key": "xe đồ chơi nhỏ",
+  "text": "Xe đồ chơi nhỏ."
+ },
+ {
+  "key": "xe đồ chơi dùng để chơi",
+  "text": "Xe đồ chơi dùng để chơi."
+ },
+ {
+  "key": "cái nón màu gì",
+  "text": "Cái nón màu gì?"
+ },
+ {
+  "key": "cái nón to hay nhỏ",
+  "text": "Cái nón to hay nhỏ?"
+ },
+ {
+  "key": "cái nón dùng để làm gì",
+  "text": "Cái nón dùng để làm gì?"
+ },
+ {
+  "key": "đội lên đầu",
+  "text": "đội lên đầu"
+ },
+ {
+  "key": "đây là cái nón",
+  "text": "Đây là cái nón."
+ },
+ {
+  "key": "cái nón màu đỏ",
+  "text": "Cái nón màu đỏ."
+ },
+ {
+  "key": "cái nón nhỏ",
+  "text": "Cái nón nhỏ."
+ },
+ {
+  "key": "cái nón dùng để đội lên đầu",
+  "text": "Cái nón dùng để đội lên đầu."
+ },
+ {
+  "key": "hộp sữa",
+  "text": "hộp sữa"
+ },
+ {
+  "key": "hộp sữa màu gì",
+  "text": "Hộp sữa màu gì?"
+ },
+ {
+  "key": "hộp sữa to hay nhỏ",
+  "text": "Hộp sữa to hay nhỏ?"
+ },
+ {
+  "key": "hộp sữa dùng để làm gì",
+  "text": "Hộp sữa dùng để làm gì?"
+ },
+ {
+  "key": "đây là hộp sữa",
+  "text": "Đây là hộp sữa."
+ },
+ {
+  "key": "hộp sữa màu trắng",
+  "text": "Hộp sữa màu trắng."
+ },
+ {
+  "key": "hộp sữa nhỏ",
+  "text": "Hộp sữa nhỏ."
+ },
+ {
+  "key": "hộp sữa dùng để uống",
+  "text": "Hộp sữa dùng để uống."
+ },
+ {
+  "key": "cái giường màu gì",
+  "text": "Cái giường màu gì?"
+ },
+ {
+  "key": "cái giường to hay nhỏ",
+  "text": "Cái giường to hay nhỏ?"
+ },
+ {
+  "key": "cái giường dùng để làm gì",
+  "text": "Cái giường dùng để làm gì?"
+ },
+ {
+  "key": "đây là cái giường",
+  "text": "Đây là cái giường."
+ },
+ {
+  "key": "cái giường màu xanh lá",
+  "text": "Cái giường màu xanh lá."
+ },
+ {
+  "key": "cái giường to",
+  "text": "Cái giường to."
+ },
+ {
+  "key": "cái giường dùng để ngủ",
+  "text": "Cái giường dùng để ngủ."
+ },
+ {
+  "key": "cái ti vi",
+  "text": "cái ti vi"
+ },
+ {
+  "key": "cái ti vi màu gì",
+  "text": "Cái ti vi màu gì?"
+ },
+ {
+  "key": "cái ti vi to hay nhỏ",
+  "text": "Cái ti vi to hay nhỏ?"
+ },
+ {
+  "key": "cái ti vi dùng để làm gì",
+  "text": "Cái ti vi dùng để làm gì?"
+ },
+ {
+  "key": "xem",
+  "text": "xem"
+ },
+ {
+  "key": "đây là cái ti vi",
+  "text": "Đây là cái ti vi."
+ },
+ {
+  "key": "cái ti vi màu đen",
+  "text": "Cái ti vi màu đen."
+ },
+ {
+  "key": "cái ti vi to",
+  "text": "Cái ti vi to."
+ },
+ {
+  "key": "cái ti vi dùng để xem",
+  "text": "Cái ti vi dùng để xem."
+ },
+ {
+  "key": "cái ghế sofa",
+  "text": "cái ghế sofa"
+ },
+ {
+  "key": "cái ghế sofa màu gì",
+  "text": "Cái ghế sofa màu gì?"
+ },
+ {
+  "key": "cái ghế sofa to hay nhỏ",
+  "text": "Cái ghế sofa to hay nhỏ?"
+ },
+ {
+  "key": "cái ghế sofa dùng để làm gì",
+  "text": "Cái ghế sofa dùng để làm gì?"
+ },
+ {
+  "key": "ngồi",
+  "text": "ngồi"
+ },
+ {
+  "key": "đây là cái ghế sofa",
+  "text": "Đây là cái ghế sofa."
+ },
+ {
+  "key": "cái ghế sofa màu cam",
+  "text": "Cái ghế sofa màu cam."
+ },
+ {
+  "key": "cái ghế sofa to",
+  "text": "Cái ghế sofa to."
+ },
+ {
+  "key": "cái ghế sofa dùng để ngồi",
+  "text": "Cái ghế sofa dùng để ngồi."
+ },
+ {
+  "key": "đúng hay không đúng",
+  "text": "Đúng hay không đúng?"
+ },
+ {
+  "key": "không đúng rồi",
+  "text": "Không đúng rồi!"
+ },
+ {
+  "key": "không đúng đâu",
+  "text": "Không đúng đâu."
+ },
+ {
+  "key": "câu này đúng mà",
+  "text": "Câu này đúng mà."
+ },
+ {
+  "key": "đúng",
+  "text": "Đúng"
+ },
+ {
+  "key": "không đúng",
+  "text": "Không đúng"
+ },
+ {
+  "key": "bạn nhìn bằng mắt",
+  "text": "Bạn nhìn bằng mắt"
+ },
+ {
+  "key": "bạn nhìn bằng tai",
+  "text": "Bạn nhìn bằng tai"
+ },
+ {
+  "key": "bạn nhìn bằng tai là không đúng",
+  "text": "Bạn nhìn bằng tai là không đúng."
+ },
+ {
+  "key": "bạn nhìn bằng gì",
+  "text": "Bạn nhìn bằng gì?"
+ },
+ {
+  "key": "bằng mắt",
+  "text": "bằng mắt"
+ },
+ {
+  "key": "bằng tai",
+  "text": "bằng tai"
+ },
+ {
+  "key": "bằng mũi",
+  "text": "bằng mũi"
+ },
+ {
+  "key": "bạn nghe bằng tai",
+  "text": "Bạn nghe bằng tai"
+ },
+ {
+  "key": "bạn nghe bằng mũi",
+  "text": "Bạn nghe bằng mũi"
+ },
+ {
+  "key": "bạn nghe bằng mũi là không đúng",
+  "text": "Bạn nghe bằng mũi là không đúng."
+ },
+ {
+  "key": "bạn nghe bằng gì",
+  "text": "Bạn nghe bằng gì?"
+ },
+ {
+  "key": "bạn ngửi bằng mũi",
+  "text": "Bạn ngửi bằng mũi"
+ },
+ {
+  "key": "bạn ngửi bằng mắt",
+  "text": "Bạn ngửi bằng mắt"
+ },
+ {
+  "key": "bạn ngửi bằng mắt là không đúng",
+  "text": "Bạn ngửi bằng mắt là không đúng."
+ },
+ {
+  "key": "bạn ngửi bằng gì",
+  "text": "Bạn ngửi bằng gì?"
+ },
+ {
+  "key": "con cá bơi dưới nước",
+  "text": "Con cá bơi dưới nước"
+ },
+ {
+  "key": "con cá bơi trên đường",
+  "text": "Con cá bơi trên đường"
+ },
+ {
+  "key": "con cá bơi trên đường là không đúng",
+  "text": "Con cá bơi trên đường là không đúng."
+ },
+ {
+  "key": "con cá bơi ở đâu",
+  "text": "Con cá bơi ở đâu?"
+ },
+ {
+  "key": "trên đường",
+  "text": "trên đường"
+ },
+ {
+  "key": "bạn uống nước bằng cái ly",
+  "text": "Bạn uống nước bằng cái ly"
+ },
+ {
+  "key": "bạn uống nước bằng cái kéo",
+  "text": "Bạn uống nước bằng cái kéo"
+ },
+ {
+  "key": "bạn uống nước bằng cái kéo là không đúng",
+  "text": "Bạn uống nước bằng cái kéo là không đúng."
+ },
+ {
+  "key": "bạn uống nước bằng gì",
+  "text": "Bạn uống nước bằng gì?"
+ },
+ {
+  "key": "bằng cái ly",
+  "text": "bằng cái ly"
+ },
+ {
+  "key": "bằng cái kéo",
+  "text": "bằng cái kéo"
+ },
+ {
+  "key": "bằng bút chì",
+  "text": "bằng bút chì"
+ },
+ {
+  "key": "bạn ăn cơm bằng cái muỗng",
+  "text": "Bạn ăn cơm bằng cái muỗng"
+ },
+ {
+  "key": "bạn ăn cơm bằng bút chì",
+  "text": "Bạn ăn cơm bằng bút chì"
+ },
+ {
+  "key": "bạn ăn cơm bằng bút chì là không đúng",
+  "text": "Bạn ăn cơm bằng bút chì là không đúng."
+ },
+ {
+  "key": "bạn ăn cơm bằng gì",
+  "text": "Bạn ăn cơm bằng gì?"
+ },
+ {
+  "key": "bằng cái muỗng",
+  "text": "bằng cái muỗng"
+ },
+ {
+  "key": "bạn cắt giấy bằng cái kéo",
+  "text": "Bạn cắt giấy bằng cái kéo"
+ },
+ {
+  "key": "bạn cắt giấy bằng cái muỗng",
+  "text": "Bạn cắt giấy bằng cái muỗng"
+ },
+ {
+  "key": "bạn cắt giấy bằng cái muỗng là không đúng",
+  "text": "Bạn cắt giấy bằng cái muỗng là không đúng."
+ },
+ {
+  "key": "bạn cắt giấy bằng gì",
+  "text": "Bạn cắt giấy bằng gì?"
+ },
+ {
+  "key": "bạn ngủ trên giường",
+  "text": "Bạn ngủ trên giường"
+ },
+ {
+  "key": "bạn ngủ trong thùng rác",
+  "text": "Bạn ngủ trong thùng rác"
+ },
+ {
+  "key": "bạn ngủ trong thùng rác là không đúng",
+  "text": "Bạn ngủ trong thùng rác là không đúng."
+ },
+ {
+  "key": "bạn ngủ ở đâu",
+  "text": "Bạn ngủ ở đâu?"
+ },
+ {
+  "key": "trong thùng rác",
+  "text": "trong thùng rác"
+ },
+ {
+  "key": "bạn mang giày ở chân",
+  "text": "Bạn mang giày ở chân"
+ },
+ {
+  "key": "bạn mang giày trên đầu",
+  "text": "Bạn mang giày trên đầu"
+ },
+ {
+  "key": "bạn mang giày trên đầu là không đúng",
+  "text": "Bạn mang giày trên đầu là không đúng."
+ },
+ {
+  "key": "bạn mang giày ở đâu",
+  "text": "Bạn mang giày ở đâu?"
+ },
+ {
+  "key": "ở chân",
+  "text": "ở chân"
+ },
+ {
+  "key": "trên đầu",
+  "text": "trên đầu"
+ },
+ {
+  "key": "ở tai",
+  "text": "ở tai"
+ },
+ {
+  "key": "bạn đội nón trên đầu",
+  "text": "Bạn đội nón trên đầu"
+ },
+ {
+  "key": "bạn đội nón ở chân",
+  "text": "Bạn đội nón ở chân"
+ },
+ {
+  "key": "bạn đội nón ở chân là không đúng",
+  "text": "Bạn đội nón ở chân là không đúng."
+ },
+ {
+  "key": "bạn đội nón ở đâu",
+  "text": "Bạn đội nón ở đâu?"
+ },
+ {
+  "key": "quả chuối màu xanh dương",
+  "text": "Quả chuối màu xanh dương"
+ },
+ {
+  "key": "quả chuối màu xanh dương là không đúng",
+  "text": "Quả chuối màu xanh dương là không đúng."
+ },
+ {
   "key": "cái ly dùng để làm gì",
   "text": "Cái ly dùng để làm gì?"
  },
@@ -2216,24 +3036,12 @@
   "text": "Xà phòng dùng để rửa tay"
  },
  {
-  "key": "cái giường dùng để làm gì",
-  "text": "Cái giường dùng để làm gì?"
- },
- {
-  "key": "cái giường dùng để ngủ",
-  "text": "Cái giường dùng để ngủ"
- },
- {
   "key": "quyển sách dùng để làm gì",
   "text": "Quyển sách dùng để làm gì?"
  },
  {
   "key": "quyển sách dùng để đọc",
   "text": "Quyển sách dùng để đọc"
- },
- {
-  "key": "đọc",
-  "text": "đọc"
  },
  {
   "key": "bút chì dùng để làm gì",
@@ -2270,10 +3078,6 @@
  {
   "key": "ti vi dùng để xem",
   "text": "Ti vi dùng để xem"
- },
- {
-  "key": "xem",
-  "text": "xem"
  },
  {
   "key": "quả bóng dùng để làm gì",
@@ -2388,20 +3192,12 @@
   "text": "tôi hát"
  },
  {
-  "key": "bạn",
-  "text": "bạn"
- },
- {
   "key": "bạn nhảy",
   "text": "bạn nhảy"
  },
  {
   "key": "cô giáo viết",
   "text": "cô giáo viết"
- },
- {
-  "key": "ăn cơm",
-  "text": "ăn cơm"
  },
  {
   "key": "uống sữa",
@@ -2414,10 +3210,6 @@
  {
   "key": "em bé uống sữa",
   "text": "em bé uống sữa"
- },
- {
-  "key": "truyện",
-  "text": "truyện"
  },
  {
   "key": "mẹ đọc truyện",
@@ -2436,10 +3228,6 @@
   "text": "cô giáo ăn bánh mì"
  },
  {
-  "key": "bóng",
-  "text": "bóng"
- },
- {
   "key": "bạn chơi bóng",
   "text": "bạn chơi bóng"
  },
@@ -2452,10 +3240,6 @@
   "text": "tôi ăn cơm ở nhà"
  },
  {
-  "key": "ở công viên",
-  "text": "ở công viên"
- },
- {
   "key": "bạn chơi bóng ở công viên",
   "text": "bạn chơi bóng ở công viên"
  },
@@ -2466,10 +3250,6 @@
  {
   "key": "mẹ đọc truyện cho em bé",
   "text": "mẹ đọc truyện cho em bé"
- },
- {
-  "key": "ở trường",
-  "text": "ở trường"
  },
  {
   "key": "tôi uống sữa ở trường",
@@ -2568,10 +3348,6 @@
   "text": "Ngủ ở đâu?"
  },
  {
-  "key": "trên giường",
-  "text": "trên giường"
- },
- {
   "key": "ngủ khi nào",
   "text": "Ngủ khi nào?"
  },
@@ -2622,18 +3398,6 @@
  {
   "key": "nhìn bằng gì",
   "text": "Nhìn bằng gì?"
- },
- {
-  "key": "bằng mắt",
-  "text": "bằng mắt"
- },
- {
-  "key": "bằng tai",
-  "text": "bằng tai"
- },
- {
-  "key": "bằng mũi",
-  "text": "bằng mũi"
  },
  {
   "key": "nhìn ở đâu",
@@ -2706,10 +3470,6 @@
  {
   "key": "sách",
   "text": "sách"
- },
- {
-  "key": "báo",
-  "text": "báo"
  },
  {
   "key": "chữ",

@@ -27,6 +27,11 @@ export const SLOT_TYPES = {
   khi:  { name: 'Khi nào?',   color: '#546e7a' },
   voi:  { name: 'Với ai?',    color: '#e05a9a' },
   cho:  { name: 'Cho ai?',    color: '#e05a9a' },
+  // Bảng mô tả (bài 5)
+  la:   { name: 'Là gì?',     color: '#f08a24' },
+  mau:  { name: 'Màu gì?',    color: '#d9473f' },
+  co:   { name: 'To hay nhỏ?', color: '#3d7dd8' },
+  dung: { name: 'Dùng để làm gì?', color: '#3fa34d' },
 };
 
 // ---------- Bài 1: từ vựng ----------
@@ -198,6 +203,61 @@ const SENTENCES_8 = {
   ],
 };
 
+// ---------- Bài 4: trả lời câu hỏi theo tình huống ----------
+// Mỗi "tranh" ghép từ các thẻ: ai, lam (việc làm), gi (cái gì, có thể không có), dau (ở đâu).
+const SCENES = [
+  { ai: 'em-be', lam: 'an', gi: 'com', dau: 'o-nha' },
+  { ai: 'nguoi-me', lam: 'nau-an', dau: 'o-nha' },
+  { ai: ['ban-be', 'bạn'], lam: ['choi-tu', 'chơi'], gi: ['qua-bong', 'bóng'], dau: ['cong-vien', 'ở công viên'] },
+  { ai: ['co-giao', 'cô giáo'], lam: ['doc-sach', 'đọc'], gi: ['doc-truyen', 'truyện'], dau: ['truong-hoc', 'ở trường'] },
+  { ai: 'nguoi-ong', lam: ['doc-sach', 'đọc'], gi: ['to-bao', 'báo'], dau: 'o-nha' },
+  { ai: 'nguoi-chi', lam: 've', gi: 'bong-hoa', dau: ['truong-hoc', 'ở trường'] },
+  { ai: 'em-be', lam: ['di-ngu', 'ngủ'], dau: ['cai-giuong', 'trên giường'] },
+  { ai: 'nguoi-ba', lam: 'boi', dau: ['di-bien', 'ở biển'] },
+  { ai: 'nguoi-anh', lam: 'dap-xe', dau: ['cong-vien', 'ở công viên'] },
+  { ai: ['ban-be', 'bạn'], lam: 'uong', gi: 'sua', dau: ['truong-hoc', 'ở trường'] },
+];
+// Câu hỏi "Tại sao?": việc làm → lý do
+const WHY = [
+  { lam: ['com', 'ăn cơm'], vi: ['doi-bung', 'đói'], because: 'bạn đói' },
+  { lam: ['nuoc-uong', 'uống nước'], vi: ['khat', 'khát'], because: 'bạn khát' },
+  { lam: 'di-ngu', vi: 'buon-ngu', because: 'bạn buồn ngủ' },
+  { lam: ['kham-benh', 'đi khám bệnh'], vi: ['dau', 'bị đau'], because: 'bạn bị đau' },
+  { lam: 'rua-tay', vi: ['bi-ban', 'tay bẩn'], because: 'tay bạn bẩn' },
+];
+
+// ---------- Bài 5: mô tả đồ vật ----------
+// name: tên đầy đủ khi nói; mau: thẻ màu; co: to / nhỏ; dung: thẻ việc làm (dùng để …)
+const DESCRIBE = [
+  { id: 'chuoi', name: 'quả chuối', mau: 'vang', co: 'nho', dung: 'an' },
+  { id: 'but-chi', name: 'cây bút chì', mau: 'vang', co: 'nho', dung: 'viet' },
+  { id: 'xe-do-choi', name: 'xe đồ chơi', mau: 'do', co: 'nho', dung: ['choi-tu', 'chơi'] },
+  { id: 'cai-non', name: 'cái nón', mau: 'do', co: 'nho', dung: ['cai-dau', 'đội lên đầu'] },
+  { id: 'sua', name: 'hộp sữa', mau: 'trang', co: 'nho', dung: 'uong' },
+  { id: 'cai-giuong', name: 'cái giường', mau: 'xanh-la', co: 'to', dung: ['di-ngu', 'ngủ'] },
+  { id: 'ti-vi', name: 'cái ti vi', mau: 'den', co: 'to', dung: ['xem-tv', 'xem'] },
+  { id: 'ghe-sofa', name: 'cái ghế sofa', mau: 'cam', co: 'to', dung: ['ngoi-yen', 'ngồi'] },
+];
+// Chữ đọc của các thẻ thuộc tính trong câu mô tả
+const COLOR_SAY = { do: 'màu đỏ', vang: 'màu vàng', 'xanh-la': 'màu xanh lá', den: 'màu đen', trang: 'màu trắng', cam: 'màu cam', 'xanh-duong': 'màu xanh dương', hong: 'màu hồng', tim: 'màu tím' };
+
+// ---------- Bài 6: điều không đúng ----------
+// a: thẻ đầu (việc làm / con vật), bad: thẻ sai, good: thẻ đúng,
+// say(x): câu với thẻ x, q: câu hỏi để sửa, opts: các thẻ để chọn khi sửa
+const ODD = [
+  { a: ['toi-thay', 'nhìn'], bad: ['tai', 'bằng tai'], good: ['mat', 'bằng mắt'], say: (x) => `Bạn nhìn ${x}`, q: 'Bạn nhìn bằng gì?', opts: [['mui', 'bằng mũi']] },
+  { a: ['nghe-nhac', 'nghe'], bad: ['mui', 'bằng mũi'], good: ['tai', 'bằng tai'], say: (x) => `Bạn nghe ${x}`, q: 'Bạn nghe bằng gì?', opts: [['mat', 'bằng mắt']] },
+  { a: 'ngui', bad: ['mat', 'bằng mắt'], good: ['mui', 'bằng mũi'], say: (x) => `Bạn ngửi ${x}`, q: 'Bạn ngửi bằng gì?', opts: [['tai', 'bằng tai']] },
+  { a: 'con-ca', bad: ['con-duong', 'trên đường'], good: ['duoi-nuoc', 'dưới nước'], say: (x) => `Con cá bơi ${x}`, q: 'Con cá bơi ở đâu?', opts: [['cai-giuong', 'trên giường']] },
+  { a: 'uong', bad: ['cai-keo', 'bằng cái kéo'], good: ['cai-ly', 'bằng cái ly'], say: (x) => `Bạn uống nước ${x}`, q: 'Bạn uống nước bằng gì?', opts: [['but-chi', 'bằng bút chì']] },
+  { a: 'an', bad: ['but-chi', 'bằng bút chì'], good: ['cai-muong', 'bằng cái muỗng'], say: (x) => `Bạn ăn cơm ${x}`, q: 'Bạn ăn cơm bằng gì?', opts: [['cai-keo', 'bằng cái kéo']] },
+  { a: 'cat-giay', bad: ['cai-muong', 'bằng cái muỗng'], good: ['cai-keo', 'bằng cái kéo'], say: (x) => `Bạn cắt giấy ${x}`, q: 'Bạn cắt giấy bằng gì?', opts: [['cai-ly', 'bằng cái ly']] },
+  { a: 'di-ngu', bad: ['thung-rac', 'trong thùng rác'], good: ['cai-giuong', 'trên giường'], say: (x) => `Bạn ngủ ${x}`, q: 'Bạn ngủ ở đâu?', opts: [['con-duong', 'trên đường']] },
+  { a: 'doi-giay', bad: ['cai-dau', 'trên đầu'], good: ['cai-chan', 'ở chân'], say: (x) => `Bạn mang giày ${x}`, q: 'Bạn mang giày ở đâu?', opts: [['tai', 'ở tai']] },
+  { a: 'cai-non', bad: ['cai-chan', 'ở chân'], good: ['cai-dau', 'trên đầu'], say: (x) => `Bạn đội nón ${x}`, q: 'Bạn đội nón ở đâu?', opts: [['tai', 'ở tai']] },
+  { a: 'chuoi', bad: ['xanh-duong', 'màu xanh dương'], good: ['vang', 'màu vàng'], say: (x) => `Quả chuối ${x}`, q: 'Quả chuối màu gì?', opts: [['tim', 'màu tím']] },
+];
+
 const SENTENCE_TIPS = [
   'Mỗi loại từ có một màu ô cố định: người màu vàng, việc làm màu xanh lá, đồ vật màu cam, nơi chốn màu tím.',
   'Khi bé chạm chưa đúng, app không nói “sai” mà chỉ cho bé thẻ đúng, rồi để bé chạm lại.',
@@ -258,12 +318,31 @@ export const LESSONS = [
       'Dẫn bé đi một vòng quanh nhà hoặc trường, chỉ và gọi tên đồ vật trong từng phòng.',
       'Có thể thay hình bằng ảnh chụp đồ vật thật trong nhà bé để bé dễ nhận ra.',
     ] },
-  { n: 4, level: 3, kind: 'soon', icon: 'hoi', title: 'Học cách trả lời câu hỏi (diễn đạt theo tình huống)',
-    desc: 'Xem tranh tình huống, trả lời câu hỏi Cái gì? Ai? Ở đâu? Làm gì? Tại sao?' },
-  { n: 5, level: 3, kind: 'soon', icon: 'qua-bong', title: 'Mô tả đối tượng (diễn đạt)',
-    desc: 'Điền bảng mô tả: là gì, màu gì, to hay nhỏ, dùng để làm gì.' },
-  { n: 6, level: 3, kind: 'soon', icon: 'ngac-nhien', title: 'Phát hiện điều không đúng trong tranh và nói cho đúng',
-    desc: 'Ví dụ: con cá bơi trên đường là không đúng. Cá bơi dưới nước.' },
+  { n: 4, level: 3, kind: 'scene', icon: 'hoi', title: 'Học cách trả lời câu hỏi (diễn đạt theo tình huống)',
+    desc: 'Xem tranh tình huống, trả lời câu hỏi Cái gì? Ai? Ở đâu? Làm gì? Tại sao?',
+    scenes: SCENES, why: WHY,
+    tips: [
+      'Mỗi “tranh” ghép từ vài thẻ: ai, đang làm gì, cái gì, ở đâu. Cô chỉ vào từng thẻ khi app đọc câu.',
+      'Bé chưa nói được thì chạm thẻ để trả lời. Bé nói được thì khuyến khích bé nói cả câu: “Mẹ nấu ăn”.',
+      'Câu hỏi “Tại sao?” khó nhất, chỉ học khi bé đã trả lời tốt Ai? Làm gì? Ở đâu?',
+      'Hỏi thêm trong đời thật: “Ai đang ăn cơm? Mình ăn ở đâu?” trong bữa ăn.',
+    ] },
+  { n: 5, level: 3, kind: 'describe', icon: 'qua-bong', title: 'Mô tả đối tượng (diễn đạt)',
+    desc: 'Điền bảng mô tả: là gì, màu gì, to hay nhỏ, dùng để làm gì.',
+    objects: DESCRIBE,
+    tips: [
+      'Mỗi ô của bảng có một câu hỏi: Là gì? Màu gì? To hay nhỏ? Dùng để làm gì? Bé chọn thẻ cho từng ô.',
+      'Điền xong, app đọc cả đoạn mô tả. Cô cùng bé nói lại từng câu.',
+      'Tập với đồ thật: cầm quả chuối, hỏi bé “Màu gì? To hay nhỏ? Dùng để làm gì?”.',
+    ] },
+  { n: 6, level: 3, kind: 'odd', icon: 'ngac-nhien', title: 'Phát hiện điều không đúng trong tranh và nói cho đúng',
+    desc: 'Ví dụ: con cá bơi trên đường là không đúng. Cá bơi dưới nước.',
+    items: ODD,
+    tips: [
+      'Bước 1 chỉ xem và nghe điều đúng. Bé hiểu điều đúng thì mới nhận ra điều không đúng.',
+      'Khi app đọc câu không đúng, cô làm mặt ngạc nhiên, lắc đầu: “Ồ, không đúng!”. Bé thường rất thích.',
+      'Ngoài đời, cô cố ý làm sai cho bé sửa: đưa bé cái muỗng để cắt giấy, đội giày lên đầu…',
+    ] },
   { n: 7, level: 1, kind: 'pick', icon: 'cai-keo', title: 'Công dụng của đồ vật',
     desc: 'Đồ vật này dùng để làm gì? Muốn làm việc này thì dùng cái gì?',
     parts: [
@@ -307,6 +386,30 @@ export function stepsOf(L, mode) {
       L.odd && { n: max + 1, name: 'Cái nào không cùng nhóm?', desc: 'Trong 3 hình, chạm vào hình khác nhóm.', odd: true },
     ].filter(Boolean);
   }
+  if (L.kind === 'scene') {
+    return [
+      { n: 1, name: 'Xem và nghe', desc: 'Xem tranh, nghe cô kể. Chưa cần trả lời.', show: true },
+      { n: 2, name: 'Ai? Làm gì?', desc: 'Nghe câu hỏi, chạm vào thẻ trả lời.', ask: ['ai', 'lam'] },
+      { n: 3, name: 'Cái gì? Ở đâu?', desc: 'Câu hỏi về đồ vật và nơi chốn.', ask: ['gi', 'dau'] },
+      { n: 4, name: 'Trộn các câu hỏi', desc: 'Ai? Làm gì? Cái gì? Ở đâu? hỏi lẫn lộn.', ask: ['ai', 'lam', 'gi', 'dau'] },
+      { n: 5, name: 'Tại sao?', desc: 'Vì sao bạn làm việc này? Chạm vào thẻ lý do.', why: true },
+    ];
+  }
+  if (L.kind === 'describe') {
+    return [
+      { n: 1, name: 'Xem và nghe', desc: 'Xem đồ vật và bảng mô tả đã điền sẵn, nghe cô đọc.', show: true },
+      { n: 2, name: 'Là gì? Dùng để làm gì?', desc: 'Bé điền 2 ô của bảng.', rows: ['la', 'dung'] },
+      { n: 3, name: 'Thêm: Màu gì?', desc: 'Bé điền 3 ô của bảng.', rows: ['la', 'mau', 'dung'] },
+      { n: 4, name: 'Đủ 4 ô', desc: 'Là gì? Màu gì? To hay nhỏ? Dùng để làm gì?', rows: ['la', 'mau', 'co', 'dung'] },
+    ];
+  }
+  if (L.kind === 'odd') {
+    return [
+      { n: 1, name: 'Xem và nghe', desc: 'Xem và nghe những điều đúng.', show: true },
+      { n: 2, name: 'Đúng hay không đúng?', desc: 'Nghe câu, chạm 👍 Đúng hoặc 👎 Không đúng.', judge: true },
+      { n: 3, name: 'Sửa cho đúng', desc: 'Nghe câu không đúng, chạm vào thẻ để sửa lại cho đúng.', fix: true },
+    ];
+  }
   if (L.sentences) {
     return Object.keys(L.sentences).map((len, i) => ({ n: i + 1, name: `Câu ${len} từ`, desc: 'Nghe câu, xếp thẻ theo đúng thứ tự.', len: Number(len) }));
   }
@@ -338,4 +441,75 @@ export function slotsAt(L, level) {
     const choose = s.opts && (!s.fixed || level >= (s.optsFrom ?? Infinity));
     return { t: s.t, q: s.q, answer: s.answer, fixed: choose ? null : tok(s.fixed), opts: choose ? s.opts.map(tok) : null };
   });
+}
+
+// ---------- Câu của bài 4, 5, 6 (dùng chung cho màn hình của bé và công cụ tạo giọng đọc) ----------
+const wd = (x) => wordOfTok(tok(x));
+
+// Bài 4: câu kể về tranh và câu hỏi theo từng loại
+export function sceneText(sc) {
+  return [cap(wd(sc.ai)), 'đang', wd(sc.lam), sc.gi && wd(sc.gi), wd(sc.dau)].filter(Boolean).join(' ');
+}
+export function sceneQ(sc, t) {
+  const ai = cap(wd(sc.ai)), lam = wd(sc.lam), gi = sc.gi ? ' ' + wd(sc.gi) : '';
+  if (t === 'ai') return `Ai đang ${lam}${gi}?`;
+  if (t === 'lam') return `${ai} đang làm gì?`;
+  if (t === 'gi') return `${ai} đang ${lam} gì?`;
+  return `${ai} đang ${lam}${gi} ở đâu?`;
+}
+export const whyQ = (w) => `Tại sao bạn ${wd(w.lam)}?`;
+export const whyText = (w) => `Bạn ${wd(w.lam)} vì ${w.because}`;
+
+// Bài 5: các ô của bảng mô tả và đoạn mô tả
+export function describeRow(o, t) {
+  if (t === 'la') return { id: o.id, say: o.name, label: o.name };
+  if (t === 'mau') return { id: o.mau, say: COLOR_SAY[o.mau] };
+  if (t === 'co') return tok(o.co);
+  return tok(o.dung);
+}
+export function describeQ(o, t) {
+  const N = cap(o.name);
+  return { la: 'Đây là cái gì?', mau: `${N} màu gì?`, co: `${N} to hay nhỏ?`, dung: `${N} dùng để làm gì?` }[t];
+}
+export function describeText(o, rows) {
+  const N = cap(o.name);
+  return [
+    `Đây là ${o.name}.`,
+    rows.includes('mau') && `${N} ${COLOR_SAY[o.mau]}.`,
+    rows.includes('co') && `${N} ${wd(o.co)}.`,
+    rows.includes('dung') && `${N} dùng để ${wd(o.dung)}.`,
+  ].filter(Boolean).join(' ');
+}
+export const COLORS_5 = ['do', 'vang', 'xanh-la', 'xanh-duong', 'den', 'trang', 'cam'];
+
+// Bài 6: câu đúng, câu không đúng và lời giải thích
+export const oddGood = (it) => it.say(wd(it.good));
+export const oddBad = (it) => it.say(wd(it.bad));
+export const oddWhyBad = (it) => `${oddBad(it)} là không đúng. ${oddGood(it)}.`;
+
+// Mọi câu app có thể đọc ở bài 4, 5, 6
+export function extraPhrases(L) {
+  const out = [];
+  if (L.kind === 'scene') {
+    for (const sc of L.scenes) {
+      out.push(sceneText(sc), ...['ai', 'lam', 'gi', 'dau'].filter((t) => t !== 'gi' || sc.gi).map((t) => sceneQ(sc, t)));
+      for (const t of ['ai', 'lam', 'gi', 'dau']) if (sc[t]) out.push(wd(sc[t]));
+    }
+    for (const w of L.why) out.push(whyQ(w), whyText(w), 'Vì ' + w.because, wd(w.lam), wd(w.vi));
+  }
+  if (L.kind === 'describe') {
+    const all = ['la', 'mau', 'co', 'dung'];
+    for (const o of L.objects) {
+      out.push(o.name, ...all.map((t) => describeQ(o, t)), ...all.map((t) => wordOfTok(describeRow(o, t))));
+      out.push(...describeText(o, all).split(/(?<=\.) /));   // app đọc nối từng câu của đoạn mô tả
+    }
+    COLORS_5.forEach((c) => out.push(COLOR_SAY[c]));
+  }
+  if (L.kind === 'odd') {
+    out.push('Đúng hay không đúng?', 'Không đúng rồi!', 'Không đúng đâu.', 'Câu này đúng mà.', 'Đúng', 'Không đúng');
+    for (const it of L.items) {
+      out.push(oddGood(it), oddBad(it), ...oddWhyBad(it).split(/(?<=\.) /), it.q, wd(it.good), wd(it.bad), ...it.opts.map(wd));
+    }
+  }
+  return out;
 }

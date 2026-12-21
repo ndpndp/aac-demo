@@ -10,7 +10,7 @@ globalThis.addEventListener = () => {};
 globalThis.matchMedia = () => ({ matches: false });
 
 const { BUILTIN_CARDS, DEFAULTS } = await import('../../js/data.js');
-const { LESSONS, tok, slotsAt } = await import('../../js/lessons-data.js');
+const { LESSONS, tok, slotsAt, extraPhrases } = await import('../../js/lessons-data.js');
 const { CONCEPTS, OBJECTS, say, whereQ, chooseQ } = await import('../../js/views/concepts.js');
 const { normKey } = await import('../../js/voice.js');
 const { cardById } = await import('../../js/store.js');
@@ -66,6 +66,7 @@ for (const L of LESSONS) {
       add(L.say(w, g.name));
     }
   }
+  extraPhrases(L).forEach(add);
   if (L.sentences) {
     for (const list of Object.values(L.sentences)) for (const s of list) {
       const toks = s.map(([, t]) => tok(t));

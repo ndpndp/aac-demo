@@ -718,3 +718,37 @@ textarea.input { resize: vertical; line-height: 1.45; font-size: 1.05rem; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+
+/* Bài 4–6: tranh ghép từ thẻ, bảng mô tả, nút Đúng / Không đúng */
+.ls-scene { display: flex; gap: 2vmin; justify-content: center; align-items: flex-start; padding: 1.6vmin 2vmin; background: #fff; border: 3px solid var(--line); border-radius: 20px; max-width: 96vw; }
+.ls-scene .card { --card: min(19vmin, 20vw); width: min(22vmin, 22vw); flex: none; }
+.ls-scene .card.ls-wrong { position: relative; border-color: #d9473f; box-shadow: 0 0 0 5px #f6c9c6; }
+.ls-scene .card.ls-wrong::after { content: '✗'; position: absolute; top: -.55em; right: -.45em; width: 1.6em; height: 1.6em; border-radius: 50%; background: #d9473f; color: #fff; font-weight: 800; font-size: clamp(1rem, 4vmin, 1.6rem); display: flex; align-items: center; justify-content: center; }
+.ls-describe { display: flex; flex-direction: column; align-items: center; gap: 1.6vh; }
+.ls-describe .card.big, .ls-play .ls-show .card.big.ls-nolabel { --card: min(24vmin, 30vw, 22vh); width: min(27vmin, 34vw, 25vh); }
+.card.ls-nolabel .label { display: none; }
+.ls-table { flex-wrap: nowrap; align-items: stretch; }
+.ls-table .ls-slot { --w: min(19vmin, 22vw); }
+.ls-table .ls-slot-q { white-space: normal; text-align: center; line-height: 1.15; border-radius: 12px; padding: .15rem .45rem; flex: 1; display: flex; align-items: center; }
+.ls-judge-q { font-weight: 800; text-align: center; margin: 0; font-size: clamp(1.05rem, 3.6vmin, 1.6rem); color: var(--primary); }
+.ls-judge-row { display: flex; gap: 5vmin; justify-content: center; width: 100%; }
+.btn.ls-judge { position: relative; flex-direction: column; gap: .2rem; min-width: min(36vmin, 40vw); min-height: min(24vmin, 26vw); font-size: clamp(1.15rem, 4.4vmin, 2rem); font-weight: 800; border-width: 4px; border-radius: 22px; background: #fff; }
+.btn.ls-judge .ls-judge-ico { font-size: 1.7em; line-height: 1; }
+.btn.ls-judge.yes { border-color: #3fa34d; }
+.btn.ls-judge.no { border-color: #d9473f; }
+.btn.ls-judge.right { box-shadow: 0 0 0 6px #c8ebcf; border-color: #2e9e44; }
+.btn.ls-judge.hint { box-shadow: 0 0 0 8px #fde9a6; border-color: #f2b705; }
+.btn.ls-judge.shake { animation: shake .35s; }
+.btn.ls-judge .cg-tick { font-size: 14vmin; }
+@media (orientation: portrait) {
+  .ls-table { display: grid; grid-template-columns: repeat(2, auto); justify-content: center; gap: 1.2vh 3vw; }
+  .ls-table .ls-slot { --w: min(36vw, 13.5vh); }
+  .ls-table .ls-slot-q { white-space: nowrap; flex: none; border-radius: 999px; font-size: clamp(.78rem, 3.4vw, 1rem); }
+  .ls-describe .card.big, .ls-play .ls-show .card.big.ls-nolabel { --card: min(30vw, 15vh); width: min(34vw, 17vh); }
+}
+.ls-scene[data-n="2"] .card { --card: min(26vmin, 30vw, 22vh); width: min(30vmin, 34vw, 25vh); }
+.ls-scene[data-n="3"] .card { --card: min(22vmin, 25vw, 20vh); width: min(25vmin, 28vw, 23vh); }
+@media (orientation: portrait) {
+  .ls-scene[data-n="2"] .card { --card: min(34vw, 20vh); width: min(38vw, 23vh); }
+  .ls-scene[data-n="3"] .card { --card: min(24vw, 18vh); width: min(27vw, 20vh); }
+}

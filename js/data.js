@@ -83,6 +83,7 @@ export const BUILTIN_CARDS = [
   img('em-be', 'em bé', 'nguoithan'), img('co-giao', 'cô giáo', 'nguoithan'), img('ban-be', 'bạn bè', 'nguoithan'),
   img('truong-hoc', 'trường học', 'nguoithan'), img('sieu-thi', 'siêu thị', 'nguoithan'),
   img('cong-vien', 'công viên', 'nguoithan'), img('bac-si', 'bác sĩ', 'nguoithan'), img('tiem-toc', 'tiệm cắt tóc', 'nguoithan'),
+  img('con-duong', 'con đường', 'nguoithan'), img('duoi-nuoc', 'dưới nước', 'nguoithan'),
 
   // Các bước nhỏ (dùng cho chuỗi hoạt động)
   img('mo-voi', 'mở vòi nước', 'buoc'), img('lam-uot-tay', 'làm ướt tay', 'buoc'), img('xoa-xa-phong', 'lấy xà phòng', 'buoc'),
@@ -103,6 +104,7 @@ export const BUILTIN_CARDS = [
   img('met', 'mệt', 'camxuc'), img('dau', 'đau', 'camxuc'), img('ngac-nhien', 'ngạc nhiên', 'camxuc'),
   img('buon-ngu', 'buồn ngủ', 'camxuc'), img('lo-lang', 'lo lắng', 'camxuc'),
   img('hit-tho', 'hít thở sâu', 'camxuc'), img('binh-tinh', 'bình tĩnh lại', 'camxuc'),
+  img('doi-bung', 'đói', 'camxuc'), img('khat', 'khát', 'camxuc'), img('bi-ban', 'bẩn', 'camxuc'),
 
   // Màu, số, vị trí, tính chất
   sw('do', 'màu đỏ', '#e53935'), sw('xanh-duong', 'màu xanh dương', '#1e63d8'), sw('xanh-la', 'màu xanh lá', '#2e9e44'),
@@ -147,6 +149,7 @@ export const BUILTIN_CARDS = [
   img('doi-giay', 'đôi giày', 'dovat'),
   // Cơ thể, giác quan
   img('mat', 'mắt', 'cothe'), img('tai', 'tai', 'cothe'), img('mui', 'mũi', 'cothe'),
+  img('cai-dau', 'đầu', 'cothe'), img('cai-chan', 'chân', 'cothe'),
   img('ngui', 'ngửi', 'tu'),
 ];
 

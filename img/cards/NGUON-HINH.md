@@ -16,6 +16,7 @@ Hình được thu nhỏ và đổi sang định dạng WebP. Các hình này đ
 | ban-chai | [2694](https://arasaac.org/pictograms/en/2694) |
 | banh-mi | [2494](https://arasaac.org/pictograms/en/2494) |
 | banh-ngot | [2502](https://arasaac.org/pictograms/en/2502) |
+| bi-ban | [37339](https://arasaac.org/pictograms/en/37339) |
 | binh-tinh | [32780](https://arasaac.org/pictograms/en/32780) |
 | boi | [24903](https://arasaac.org/pictograms/en/24903) |
 | bon-cau | [2430](https://arasaac.org/pictograms/en/2430) |
@@ -29,8 +30,10 @@ Hình được thu nhỏ và đổi sang định dạng WebP. Các hình này đ
 | buon-ngu | [8513](https://arasaac.org/pictograms/en/8513) |
 | but-chi | [2440](https://arasaac.org/pictograms/en/2440) |
 | cai-ao | [2309](https://arasaac.org/pictograms/en/2309) |
+| cai-chan | [25327](https://arasaac.org/pictograms/en/25327) |
 | cai-chao | [2558](https://arasaac.org/pictograms/en/2558) |
 | cai-chuong | [5938](https://arasaac.org/pictograms/en/5938) |
+| cai-dau | [2673](https://arasaac.org/pictograms/en/2673) |
 | cai-dia | [2532](https://arasaac.org/pictograms/en/2532) |
 | cai-gi | [22620](https://arasaac.org/pictograms/en/22620) |
 | cai-giuong | [2304](https://arasaac.org/pictograms/en/2304) |
@@ -58,6 +61,7 @@ Hình được thu nhỏ và đổi sang định dạng WebP. Các hình này đ
 | con-ca | [2520](https://arasaac.org/pictograms/en/2520) |
 | con-chim | [2490](https://arasaac.org/pictograms/en/2490) |
 | con-cho | [7202](https://arasaac.org/pictograms/en/7202) |
+| con-duong | [2299](https://arasaac.org/pictograms/en/2299) |
 | con-ga | [2403](https://arasaac.org/pictograms/en/2403) |
 | con-heo | [24972](https://arasaac.org/pictograms/en/24972) |
 | con-meo | [7114](https://arasaac.org/pictograms/en/7114) |
@@ -83,6 +87,7 @@ Hình được thu nhỏ và đổi sang định dạng WebP. Các hình này đ
 | doc-sach | [31680](https://arasaac.org/pictograms/en/31680) |
 | doc-truyen | [8346](https://arasaac.org/pictograms/en/8346) |
 | doi | [8109](https://arasaac.org/pictograms/en/8109) |
+| doi-bung | [31890](https://arasaac.org/pictograms/en/31890) |
 | doi-dua | [32090](https://arasaac.org/pictograms/en/32090) |
 | doi-giay | [2621](https://arasaac.org/pictograms/en/2621) |
 | dong-ho-bao-thuc | [5560](https://arasaac.org/pictograms/en/5560) |
@@ -90,6 +95,7 @@ Hình được thu nhỏ và đổi sang định dạng WebP. Các hình này đ
 | du-xa | [37977](https://arasaac.org/pictograms/en/37977) |
 | dung | [7195](https://arasaac.org/pictograms/en/7195) |
 | duoi | [7047](https://arasaac.org/pictograms/en/7047) |
+| duoi-nuoc | [2925](https://arasaac.org/pictograms/en/2925) |
 | em-be | [2275](https://arasaac.org/pictograms/en/2275) |
 | ghe-sofa | [2571](https://arasaac.org/pictograms/en/2571) |
 | gian | [2374](https://arasaac.org/pictograms/en/2374) |
@@ -113,6 +119,7 @@ Hình được thu nhỏ và đổi sang định dạng WebP. Các hình này đ
 | keo-quan-xuong | [10143](https://arasaac.org/pictograms/en/10143) |
 | khac | [17054](https://arasaac.org/pictograms/en/17054) |
 | kham-benh | [20097](https://arasaac.org/pictograms/en/20097) |
+| khat | [32140](https://arasaac.org/pictograms/en/32140) |
 | khen | [4563](https://arasaac.org/pictograms/en/4563) |
 | khoa-voi | [37022](https://arasaac.org/pictograms/en/37022) |
 | khoi-mau | [4930](https://arasaac.org/pictograms/en/4930) |

@@ -1,12 +1,15 @@
 // Bài tập phát triển ngôn ngữ và tư duy (nội dung ở js/lessons-data.js).
-// Ba khuôn bài tập: chọn hình đúng (pick), phân loại (sort), ghép câu (sentence).
+// Các khuôn bài tập: chọn hình đúng (pick), phân loại (sort), ghép câu (sentence),
+// trả lời câu hỏi về tranh (scene), bảng mô tả (describe), tìm điều không đúng (odd).
 // Nguyên tắc chung: bé chọn chưa đúng thì app không nói "sai" mà chỉ cho bé thẻ đúng, rồi để bé làm lại.
 import { h, cardEl, enterChildMode } from '../ui.js';
 import { getTool, setTool, cardById, getProgress, addProgress } from '../store.js';
 import { speakText, stop } from '../speech.js';
 import { celebrate } from '../confetti.js';
 import { tipBox, playBar, stepTitle, toggle, shuffle } from './common.js';
-import { LESSONS, LEVELS, SLOT_TYPES, lessonByN, stepsOf, slotsAt, tok } from '../lessons-data.js';
+import { LESSONS, LEVELS, SLOT_TYPES, lessonByN, stepsOf, slotsAt, tok,
+  sceneText, sceneQ, whyQ, whyText, describeRow, describeQ, describeText, COLORS_5,
+  oddGood, oddBad, oddWhyBad } from '../lessons-data.js';
 
 const ROUNDS = 6;      // số câu hỏi mỗi buổi (chọn hình, phân loại)
 const SENTENCES = 5;   // số câu mỗi buổi (ghép câu)
@@ -160,11 +163,14 @@ export function lessonsPlay(root) {
   };
   if (L.kind === 'pick') playPick(ctx);
   else if (L.kind === 'sort') playSort(ctx);
+  else if (L.kind === 'scene') playScene(ctx);
+  else if (L.kind === 'describe') playDescribe(ctx);
+  else if (L.kind === 'odd') playOddOne(ctx);
   else playSentence(ctx);
 }
 
 // Gắn xử lý chạm cho các lựa chọn có một đáp án đúng
-function bindChoices(options, truth, onRight) {
+function bindChoices(options, truth, onRight, wrongText = 'Đây nè. ' + truth) {
   let tries = 0, done = false;
   for (const o of options) {
     o.el.addEventListener('click', async () => {
@@ -180,7 +186,7 @@ function bindChoices(options, truth, onRight) {
       } else {
         shake(o.el);
         options.find((x) => x.ok).el.classList.add('hint');
-        await speakText('Đây nè. ' + truth);
+        await speakText(wrongText);
       }
     });
   }
@@ -519,4 +525,212 @@ function playSentence(ctx) {
   }
 
   start();
+}
+
+// ---------- Khuôn 4: Trả lời câu hỏi về tranh (bài 4) ----------
+// "Tranh" ghép từ các thẻ của tình huống: ai, làm gì, cái gì, ở đâu.
+const sceneCards = (sc) => ['ai', 'lam', 'gi', 'dau'].filter((k) => sc[k]).map((k) => tok(sc[k]));
+function sceneEl(cards, opts = {}) {
+  return h('div.ls-scene', { 'data-n': cards.length }, cards.map((t, i) => tCard(t, { tag: 'div.card', class: opts.wrong === i ? 'ls-wrong' : '' })));
+}
+// Lấy các thẻ gây nhiễu khác nhau, không trùng thẻ đúng
+function distinctOthers(right, list, n) {
+  const out = [];
+  for (const t of shuffle(list)) if (t.id !== right.id && !out.some((o) => o.id === t.id)) out.push(t);
+  return out.slice(0, n);
+}
+const optEls = (right, others) => shuffle([{ t: right, ok: true }, ...others.map((t) => ({ t, ok: false }))])
+  .map((o) => ({ ok: o.ok, t: o.t, el: tCard(o.t, { class: 'cg-answer ls-opt' }) }));
+
+function playScene(ctx) {
+  const { L, step, wrap, head } = ctx;
+  if (step.show) {
+    const list = [
+      ...shuffle(L.scenes).map((sc) => ({ cards: sceneCards(sc), text: sceneText(sc) })),
+      ...L.why.map((w) => ({ cards: [tok(w.lam), tok(w.vi)], text: whyText(w) })),
+    ];
+    return showLoop(ctx, list.length, (i) => ({ text: list[i].text, stage: sceneEl(list[i].cards) }));
+  }
+
+  let round = 0, self = 0;
+  if (step.why) {
+    const order = [...shuffle(L.why), ...shuffle(L.why)].slice(0, ROUNDS);
+    const ask = () => {
+      if (round >= order.length) return finish(ctx, order.length, self);
+      const w = order[round];
+      const q = whyQ(w);
+      const options = optEls(tok(w.vi), distinctOthers(tok(w.vi), L.why.map((x) => tok(x.vi)), 2));
+      bindChoices(options, whyText(w), (first) => { if (first) self++; round++; ask(); }, 'Đây nè. Vì ' + w.because);
+      wrap.replaceChildren(head(`Câu ${round + 1}/${order.length}`),
+        h('div.ls-show', tCard(tok(w.lam), { class: 'big', onclick: () => speakText(q) })),
+        h('p.cg-q', { onclick: () => speakText(q) }, q, ' 🔊'),
+        h('div.cg-options.ls-options', { 'data-n': options.length }, options.map((o) => o.el)));
+      speakText(q);
+    };
+    return ask();
+  }
+
+  // Câu hỏi Ai? Làm gì? Cái gì? Ở đâu? về các tranh (không hỏi liền hai câu về cùng một tranh)
+  const qs = shuffle(L.scenes.flatMap((sc) => step.ask.filter((t) => sc[t]).map((t) => ({ sc, t }))));
+  const order = [];
+  while (order.length < ROUNDS && qs.length) {
+    const i = qs.findIndex((x) => x.sc !== order[order.length - 1]?.sc);
+    order.push(qs.splice(i < 0 ? 0 : i, 1)[0]);
+  }
+  const ask = () => {
+    if (round >= order.length) return finish(ctx, order.length, self);
+    const { sc, t } = order[round];
+    const q = sceneQ(sc, t);
+    const right = tok(sc[t]);
+    const options = optEls(right, distinctOthers(right, L.scenes.filter((x) => x[t]).map((x) => tok(x[t])), 2));
+    bindChoices(options, sceneText(sc), (first) => { if (first) self++; round++; ask(); });
+    wrap.replaceChildren(head(`Câu ${round + 1}/${order.length}`),
+      sceneEl(sceneCards(sc)),
+      h('p.cg-q', { onclick: () => speakText(q) }, q, ' 🔊'),
+      h('div.cg-options.ls-options', { 'data-n': options.length }, options.map((o) => o.el)));
+    speakText(q);
+  };
+  ask();
+}
+
+// ---------- Khuôn 5: Bảng mô tả (bài 5) ----------
+const DESC_ROUNDS = 4;   // số đồ vật mỗi buổi
+const ALL_ROWS = ['la', 'mau', 'co', 'dung'];
+const objTok = (o, label) => ({ id: o.id, say: o.name, label });
+
+function playDescribe(ctx) {
+  const { L, step, wrap, head } = ctx;
+  if (step.show) {
+    const order = shuffle(L.objects);
+    return showLoop(ctx, order.length, (i) => {
+      const o = order[i];
+      return {
+        text: describeText(o, ALL_ROWS),
+        stage: h('div.ls-describe',
+          tCard(objTok(o, o.name), { class: 'big', onclick: () => speakText(describeText(o, ALL_ROWS)) }),
+          h('div.ls-slots.ls-table', ALL_ROWS.map((t) => slotEl(t, tCard(describeRow(o, t), { tag: 'div.card' }))))),
+      };
+    });
+  }
+
+  const rows = step.rows;
+  const order = shuffle(L.objects).slice(0, DESC_ROUNDS);
+  let round = 0, self = 0;
+  const choicesFor = (o, t) => {
+    const right = describeRow(o, t);
+    if (t === 'co') return { right, list: shuffle([tok('to'), tok('nho')]) };
+    const pool = t === 'mau' ? COLORS_5.map((c) => describeRow({ ...o, mau: c }, 'mau'))
+      : L.objects.map((x) => describeRow(x, t));
+    return { right, list: shuffle([right, ...distinctOthers(right, pool, 2)]) };
+  };
+
+  function one() {
+    if (round >= order.length) return finish(ctx, order.length, self);
+    const o = order[round];
+    const els = rows.map((t) => slotEl(t, null));
+    const area = h('div.ls-ask');
+    let i = 0, helped = false;
+
+    function ask() {
+      els.forEach((e, j) => e.classList.toggle('now', j === i));
+      if (i >= rows.length) return done();
+      const t = rows[i];
+      const q = describeQ(o, t);
+      const { right, list } = choicesFor(o, t);
+      let filled = false;
+      const options = list.map((x) => {
+        const el = tCard(x, { class: 'cg-answer ls-opt' });
+        el.addEventListener('click', async () => {
+          if (filled) return;
+          if (x.id !== right.id) {
+            helped = true;
+            shake(el);
+            options.find((y) => y.x.id === right.id)?.el.classList.add('hint');
+            speakText('Đây nè. ' + word(right));
+            return;
+          }
+          filled = true;
+          fillSlot(els[i], right);
+          await speakText(word(right));
+          i++;
+          ask();
+        });
+        return { x, el };
+      });
+      area.replaceChildren(
+        h('p.cg-q', { onclick: () => speakText(q) }, q, ' 🔊'),
+        h('div.cg-options.ls-options', { 'data-n': options.length }, options.map((x) => x.el)));
+      speakText(q);
+    }
+    async function done() {
+      if (!helped) self++;
+      const text = describeText(o, rows);
+      area.replaceChildren(h('div.cg-actions',
+        h('button.btn.big', { type: 'button', onclick: () => readSentence(els, text) }, '🔊 Đọc lại'),
+        h('button.btn.primary.big', { type: 'button', onclick: () => { stop(); round++; one(); } }, round + 1 >= order.length ? 'Xong ✓' : 'Tiếp ›')));
+      await readSentence(els, text);
+    }
+    // Hình đồ vật không có chữ, để bé tự gọi tên
+    wrap.replaceChildren(head(`Đồ vật ${round + 1}/${order.length}`),
+      h('div.ls-show', tCard(objTok(o, ''), { class: 'big ls-nolabel', onclick: () => speakText(describeQ(o, rows[Math.min(i, rows.length - 1)])) })),
+      h('div.ls-slots.ls-table', els),
+      area);
+    ask();
+  }
+  one();
+}
+
+// ---------- Khuôn 6: Tìm điều không đúng (bài 6) ----------
+function playOddOne(ctx) {
+  const { L, step, wrap, head } = ctx;
+  const pair = (it, x, wrong) => sceneEl([tok(it.a), tok(x)], { wrong: wrong ? 1 : -1 });
+  if (step.show) {
+    const order = shuffle(L.items);
+    return showLoop(ctx, order.length, (i) => ({ text: oddGood(order[i]), stage: pair(order[i], order[i].good) }));
+  }
+  const order = shuffle(L.items).slice(0, ROUNDS);
+  let round = 0, self = 0;
+  const next = (first) => { if (first) self++; round++; ask(); };
+
+  // Bước 2: nghe câu, chọn Đúng / Không đúng (khoảng một nửa là câu không đúng)
+  const bads = shuffle(order.map((_, i) => i < Math.ceil(order.length / 2)));
+  function judge() {
+    const it = order[round];
+    const isBad = bads[round];
+    const text = isBad ? oddBad(it) : oddGood(it);
+    const yes = h('button.btn.ls-judge.yes', { type: 'button' }, h('span.ls-judge-ico', { 'aria-hidden': 'true' }, '👍'), 'Đúng');
+    const no = h('button.btn.ls-judge.no', { type: 'button' }, h('span.ls-judge-ico', { 'aria-hidden': 'true' }, '👎'), 'Không đúng');
+    bindChoices([{ ok: !isBad, el: yes }, { ok: isBad, el: no }],
+      isBad ? oddWhyBad(it) : oddGood(it), next,
+      isBad ? `Không đúng đâu. ${oddGood(it)}` : `Câu này đúng mà. ${oddGood(it)}`);
+    const say = () => speakText(`${text}. Đúng hay không đúng?`);
+    wrap.replaceChildren(head(`Câu ${round + 1}/${order.length}`),
+      pair(it, isBad ? it.bad : it.good),
+      h('p.cg-q', { onclick: say }, text, ' 🔊'),
+      h('p.ls-judge-q', 'Đúng hay không đúng?'),
+      h('div.ls-judge-row', yes, no));
+    say();
+  }
+  // Bước 3: câu không đúng, bé chọn thẻ để sửa cho đúng
+  function fix() {
+    const it = order[round];
+    const options = optEls(tok(it.good), [tok(it.bad), ...it.opts.map(tok)]);
+    const stage = pair(it, it.bad, true);
+    bindChoices(options, oddGood(it), (first) => {
+      stage.replaceWith(pair(it, it.good));
+      setTimeout(() => next(first), 900);
+    });
+    const say = () => speakText(`${oddBad(it)}. Không đúng rồi! ${it.q}`);
+    wrap.replaceChildren(head(`Câu ${round + 1}/${order.length}`),
+      stage,
+      h('p.cg-q', { onclick: say }, oddBad(it), ' ✗ 🔊'),
+      h('p.ls-judge-q', it.q),
+      h('div.cg-options.ls-options', { 'data-n': options.length }, options.map((o) => o.el)));
+    say();
+  }
+  function ask() {
+    if (round >= order.length) return finish(ctx, order.length, self);
+    if (step.judge) judge(); else fix();
+  }
+  ask();
 }
