@@ -1,5 +1,5 @@
 // Cho app chạy khi không có mạng. Đổi VERSION mỗi lần cập nhật để máy tải bản mới.
-const VERSION = '20261221-1353';
+const VERSION = '20261221-1400';
 const CACHE = 'aac-lop-em-' + VERSION;
 const FILES = [
   './',

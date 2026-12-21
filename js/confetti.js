@@ -40,18 +40,18 @@ export function celebrate() {
   for (let i = 0; i < N; i++) {
     const left = i % 2 === 0;
     const ang = (left ? -60 : -120) + (Math.random() - 0.5) * 40;
-    const sp = unit * (0.022 + Math.random() * 0.018);
+    const k = 0.035 + Math.random() * 0.02; // bay lên khoảng 40–85% chiều cao màn hình
     parts.push({
       x: left ? W * 0.08 : W * 0.92, y: H * 0.95,
-      vx: Math.cos(ang * Math.PI / 180) * sp, vy: Math.sin(ang * Math.PI / 180) * sp,
-      w: unit * (0.012 + Math.random() * 0.01), h: unit * (0.006 + Math.random() * 0.006),
+      vx: Math.cos(ang * Math.PI / 180) * W * k * 0.5, vy: Math.sin(ang * Math.PI / 180) * H * k,
+      w: unit * (0.016 + Math.random() * 0.012), h: unit * (0.008 + Math.random() * 0.006),
       rot: Math.random() * Math.PI, vr: (Math.random() - 0.5) * 0.3,
       c: COLORS[i % COLORS.length], wob: Math.random() * Math.PI * 2,
       delay: Math.floor(Math.random() * 8),
     });
   }
 
-  const g = unit * 0.0007;
+  const g = H * 0.0009, fall = H * 0.0045; // rơi chậm, có tốc độ rơi tối đa
   const LIFE = 130; // số khung hình (~2,2 giây)
   let f = 0;
   const tick = () => {
@@ -62,7 +62,7 @@ export function celebrate() {
     ctx.globalAlpha = fade;
     for (const p of parts) {
       if (f < p.delay) continue;
-      p.vx *= 0.985; p.vy = p.vy * 0.985 + g;
+      p.vx *= 0.985; p.vy = Math.min(p.vy * 0.985 + g, fall);
       p.wob += 0.15;
       p.x += p.vx + Math.sin(p.wob) * 0.6; p.y += p.vy; p.rot += p.vr;
       ctx.save();
