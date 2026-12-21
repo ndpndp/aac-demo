@@ -4,6 +4,7 @@
 import { h, cardEl, enterChildMode } from '../ui.js';
 import { getTool, setTool, cardById, getProgress, addProgress } from '../store.js';
 import { speakText, stop } from '../speech.js';
+import { celebrate } from '../confetti.js';
 import { tipBox, playBar, stepTitle, toggle, shuffle } from './common.js';
 import { LESSONS, LEVELS, SLOT_TYPES, lessonByN, stepsOf, slotsAt, tok } from '../lessons-data.js';
 
@@ -214,6 +215,7 @@ function finish(ctx, total, self) {
       next && good && h('button.btn.primary.big', { type: 'button', onclick: () => {
         s.step[L.n] = next.n; setTool('lessons', s); ctx.restart();
       } }, `Sang bước ${next.n} ›`))));
+  celebrate();
   speakText('Giỏi lắm!');
 }
 

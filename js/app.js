@@ -55,7 +55,7 @@ const main = document.getElementById('view');
 
 function render() {
   stop();
-  document.querySelectorAll('.modal-back, .chosen-overlay').forEach((m) => m.remove());
+  document.querySelectorAll('.modal-back, .chosen-overlay, canvas.confetti').forEach((m) => m.remove());
   document.body.classList.remove('modal-open');
   const path = location.hash.replace(/^#\/?/, '').split('?')[0];
   // Màn hình nhập mật mã trước khi dùng app (js/lock.js)

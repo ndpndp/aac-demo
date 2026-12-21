@@ -3,6 +3,7 @@
 import { h, cardEl, enterChildMode } from '../ui.js';
 import { getTool, setTool, cardById } from '../store.js';
 import { speakText, stop } from '../speech.js';
+import { celebrate } from '../confetti.js';
 import { tipBox, playBar, stepTitle } from './common.js';
 
 export const OBJECTS = [
@@ -235,6 +236,7 @@ export function conceptPlay(root) {
         next && firstTry >= ROUNDS - 1 && h('button.btn.primary.big', { type: 'button', onclick: () => {
           st.step = next.n; setTool('concept', st); stop(); conceptPlayRestart();
         } }, `Sang bước ${next.n} ›`))));
+    celebrate();
     speakText('Giỏi lắm!');
   }
   function conceptPlayRestart() { root.replaceChildren(); conceptPlay(root); }

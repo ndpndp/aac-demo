@@ -90,6 +90,8 @@ export function settingsView(root) {
       toggle('Chữ in hoa', s.upper, (v) => setSettings({ upper: v })),
       toggle('Giảm chuyển động', s.lowMotion, (v) => setSettings({ lowMotion: v }),
         'Tắt rung, phóng to và hiệu ứng trượt. Nên bật cho bé dễ bị kích thích hoặc khó chịu với chuyển động.'),
+      toggle('Bắn pháo hoa khi bé làm xong bài', s.confetti !== false, (v) => setSettings({ confetti: v }),
+        'Pháo hoa giấy nhẹ, khoảng 2 giây, không có tiếng. Tự tắt khi bật “Giảm chuyển động”.'),
     ),
     h('section.panel',
       h('h2', 'Giọng đọc'),

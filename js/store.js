@@ -17,6 +17,7 @@ export const SETTING_DEFAULTS = {
   onboarded: false,
   lastBackup: 0,       // lần xuất sao lưu gần nhất (ms)
   lowMotion: false,    // giảm chuyển động cho bé nhạy cảm
+  confetti: true,      // bắn pháo hoa giấy khi bé làm xong bài
   voicePack: true,     // dùng giọng đọc có sẵn của app (Mỹ Duyên) thay cho giọng máy
 };
 

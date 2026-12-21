@@ -1,5 +1,5 @@
 // Cho app chạy khi không có mạng. Đổi VERSION mỗi lần cập nhật để máy tải bản mới.
-const VERSION = '20261221-1311';
+const VERSION = '20261221-1353';
 const CACHE = 'aac-lop-em-' + VERSION;
 const FILES = [
   './',
@@ -235,6 +235,7 @@ const FILES = [
   'img/cards/xoa-xa-phong.webp',
   'img/cards/xong.webp',
   'js/app.js',
+  'js/confetti.js',
   'js/data.js',
   'js/features.js',
   'js/install.js',
