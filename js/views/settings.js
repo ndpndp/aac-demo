@@ -3,6 +3,7 @@ import { getSettings, setSettings, exportBackup, importBackup, loadLocalData, wi
 import { modal } from '../ui.js';
 import { viVoices, onVoicesReady, speakText } from '../speech.js';
 import { toggle } from './common.js';
+import { hasVoicePack, VOICE_NAME } from '../voice.js';
 import { isOn } from '../features.js';
 import { installSteps } from '../install.js';
 import { lockSteps } from './guide.js';
@@ -13,11 +14,14 @@ export function settingsView(root) {
 
   function drawVoices() {
     const vs = viVoices();
+    // Đang dùng giọng có sẵn của app thì không cần cảnh báo máy thiếu giọng tiếng Việt
+    const packOn = hasVoicePack() && getSettings().voicePack !== false;
     voiceBox.replaceChildren(
-      h('span', 'Giọng đọc của máy'),
-      vs.length
+      h('span', packOn ? 'Giọng của máy (dùng cho câu app chưa có sẵn)' : 'Giọng đọc của máy'),
+      vs.length || packOn
         ? h('select.input', { onchange: (e) => setSettings({ voiceURI: e.target.value }) },
-          vs.map((v) => h('option', { value: v.voiceURI, selected: v.voiceURI === s.voiceURI }, v.name)))
+          vs.length ? vs.map((v) => h('option', { value: v.voiceURI, selected: v.voiceURI === s.voiceURI }, v.name))
+            : [h('option', 'Máy chưa có giọng tiếng Việt')])
         : h('p.warn', 'Máy này chưa có giọng đọc tiếng Việt. '
           + (isOn('library') ? 'Cô có thể ghi âm giọng mình cho từng thẻ ở “Thư viện thẻ”, hoặc cài' : 'Hãy cài')
           + ' giọng tiếng Việt trong cài đặt của máy (Android: Chuyển văn bản thành giọng nói; iPhone/iPad: Trợ năng › Nội dung được đọc › Giọng nói).'),
@@ -90,6 +94,8 @@ export function settingsView(root) {
     h('section.panel',
       h('h2', 'Giọng đọc'),
       toggle('Đọc to khi chạm thẻ', s.speak, (v) => setSettings({ speak: v })),
+      hasVoicePack() && toggle(`Dùng giọng đọc có sẵn (cô ${VOICE_NAME})`, s.voicePack !== false, (v) => { setSettings({ voicePack: v }); drawVoices(); },
+        'Giọng giống nhau trên mọi máy, đọc được cả khi máy không có giọng tiếng Việt và khi không có mạng. Tắt để dùng giọng của máy.'),
       isOn('library') && toggle('Ưu tiên giọng cô đã ghi âm', s.preferRecording, (v) => setSettings({ preferRecording: v })),
       voiceBox,
       h('label.field', h('span', 'Tốc độ đọc ', rateOut),
@@ -107,11 +113,13 @@ export function settingsView(root) {
         fileIn),
     ),
     h('section.panel',
-      h('h2', 'Nguồn hình'),
+      h('h2', 'Nguồn hình và giọng đọc'),
       h('p', 'Các hình thẻ có sẵn là ký hiệu của ', h('b', 'ARASAAC'), ', tác giả Sergio Palao, thuộc sở hữu của Chính phủ Aragón (Tây Ban Nha). Hình được chia sẻ theo giấy phép ',
         h('a', { href: 'https://creativecommons.org/licenses/by-nc-sa/4.0/deed.vi', target: '_blank', rel: 'noopener' }, 'Creative Commons BY-NC-SA'),
         ': được dùng và in miễn phí, cần ghi nguồn, không dùng để bán.'),
       h('p.muted', 'Xem thêm hình tại ', h('a', { href: 'https://arasaac.org', target: '_blank', rel: 'noopener' }, 'arasaac.org'), '. Thẻ cô tự chụp là của cô.'),
+      h('p', 'Giọng đọc có sẵn: tạo bằng ', h('a', { href: 'https://github.com/pnnbao97/VieNeu-TTS', target: '_blank', rel: 'noopener' }, 'VieNeu-TTS'),
+        ` (giọng ${VOICE_NAME}) của tác giả Phạm Nguyễn Ngọc Bảo, giấy phép Apache 2.0.`),
     ),
     h('section.panel',
       h('h2', 'Cài app, khoá máy cho bé'),

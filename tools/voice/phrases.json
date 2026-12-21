@@ -1,0 +1,2738 @@
+[
+ {
+  "key": "tôi muốn",
+  "text": "tôi muốn"
+ },
+ {
+  "key": "tôi có",
+  "text": "tôi có"
+ },
+ {
+  "key": "tôi thấy",
+  "text": "tôi thấy"
+ },
+ {
+  "key": "tôi",
+  "text": "tôi"
+ },
+ {
+  "key": "muốn",
+  "text": "muốn"
+ },
+ {
+  "key": "nữa",
+  "text": "nữa"
+ },
+ {
+  "key": "giúp",
+  "text": "giúp"
+ },
+ {
+  "key": "không",
+  "text": "không"
+ },
+ {
+  "key": "có",
+  "text": "có"
+ },
+ {
+  "key": "thích",
+  "text": "thích"
+ },
+ {
+  "key": "cái khác",
+  "text": "cái khác"
+ },
+ {
+  "key": "xong",
+  "text": "xong"
+ },
+ {
+  "key": "dừng",
+  "text": "dừng"
+ },
+ {
+  "key": "đợi",
+  "text": "đợi"
+ },
+ {
+  "key": "ăn",
+  "text": "ăn"
+ },
+ {
+  "key": "uống",
+  "text": "uống"
+ },
+ {
+  "key": "nhai",
+  "text": "nhai"
+ },
+ {
+  "key": "ngon",
+  "text": "ngon"
+ },
+ {
+  "key": "đi",
+  "text": "đi"
+ },
+ {
+  "key": "chơi",
+  "text": "chơi"
+ },
+ {
+  "key": "cái gì",
+  "text": "cái gì?"
+ },
+ {
+  "key": "của tôi",
+  "text": "của tôi"
+ },
+ {
+  "key": "hỏi",
+  "text": "hỏi"
+ },
+ {
+  "key": "đến lượt",
+  "text": "đến lượt"
+ },
+ {
+  "key": "khen",
+  "text": "khen"
+ },
+ {
+  "key": "và",
+  "text": "và"
+ },
+ {
+  "key": "tô màu",
+  "text": "tô màu"
+ },
+ {
+  "key": "vẽ",
+  "text": "vẽ"
+ },
+ {
+  "key": "cắt giấy",
+  "text": "cắt giấy"
+ },
+ {
+  "key": "phân loại",
+  "text": "phân loại"
+ },
+ {
+  "key": "viết",
+  "text": "viết"
+ },
+ {
+  "key": "đọc sách",
+  "text": "đọc sách"
+ },
+ {
+  "key": "học toán",
+  "text": "học toán"
+ },
+ {
+  "key": "học số",
+  "text": "học số"
+ },
+ {
+  "key": "học chữ",
+  "text": "học chữ"
+ },
+ {
+  "key": "màu sắc",
+  "text": "màu sắc"
+ },
+ {
+  "key": "đếm",
+  "text": "đếm"
+ },
+ {
+  "key": "hình học",
+  "text": "hình học"
+ },
+ {
+  "key": "đọc truyện",
+  "text": "đọc truyện"
+ },
+ {
+  "key": "nói chuyện",
+  "text": "nói chuyện"
+ },
+ {
+  "key": "nghe nhạc",
+  "text": "nghe nhạc"
+ },
+ {
+  "key": "vẽ màu nước",
+  "text": "vẽ màu nước"
+ },
+ {
+  "key": "may thêu",
+  "text": "may thêu"
+ },
+ {
+  "key": "quả bóng",
+  "text": "quả bóng"
+ },
+ {
+  "key": "chồng vòng",
+  "text": "chồng vòng"
+ },
+ {
+  "key": "ghép hình khối",
+  "text": "ghép hình khối"
+ },
+ {
+  "key": "lắp ráp",
+  "text": "lắp ráp"
+ },
+ {
+  "key": "xỏ hạt",
+  "text": "xỏ hạt"
+ },
+ {
+  "key": "xếp khối",
+  "text": "xếp khối"
+ },
+ {
+  "key": "khối màu",
+  "text": "khối màu"
+ },
+ {
+  "key": "xếp hình",
+  "text": "xếp hình"
+ },
+ {
+  "key": "thú bông",
+  "text": "thú bông"
+ },
+ {
+  "key": "xe đồ chơi",
+  "text": "xe đồ chơi"
+ },
+ {
+  "key": "con vật",
+  "text": "con vật"
+ },
+ {
+  "key": "thổi bong bóng",
+  "text": "thổi bong bóng"
+ },
+ {
+  "key": "thổi còi",
+  "text": "thổi còi"
+ },
+ {
+  "key": "thổi nến",
+  "text": "thổi nến"
+ },
+ {
+  "key": "đất sét",
+  "text": "đất sét"
+ },
+ {
+  "key": "bóp quả bóng",
+  "text": "bóp quả bóng"
+ },
+ {
+  "key": "chơi cùng bạn",
+  "text": "chơi cùng bạn"
+ },
+ {
+  "key": "vận động",
+  "text": "vận động"
+ },
+ {
+  "key": "đá bóng",
+  "text": "đá bóng"
+ },
+ {
+  "key": "bóng rổ",
+  "text": "bóng rổ"
+ },
+ {
+  "key": "sàn nhún",
+  "text": "sàn nhún"
+ },
+ {
+  "key": "xích đu",
+  "text": "xích đu"
+ },
+ {
+  "key": "cầu tuột",
+  "text": "cầu tuột"
+ },
+ {
+  "key": "leo",
+  "text": "leo"
+ },
+ {
+  "key": "đu xà",
+  "text": "đu xà"
+ },
+ {
+  "key": "đi bộ",
+  "text": "đi bộ"
+ },
+ {
+  "key": "đạp xe",
+  "text": "đạp xe"
+ },
+ {
+  "key": "bơi",
+  "text": "bơi"
+ },
+ {
+  "key": "nhảy",
+  "text": "nhảy"
+ },
+ {
+  "key": "nhà banh",
+  "text": "nhà banh"
+ },
+ {
+  "key": "cù lét",
+  "text": "cù lét"
+ },
+ {
+  "key": "bữa sáng",
+  "text": "bữa sáng"
+ },
+ {
+  "key": "bánh",
+  "text": "bánh"
+ },
+ {
+  "key": "trái cây",
+  "text": "trái cây"
+ },
+ {
+  "key": "nước uống",
+  "text": "nước uống"
+ },
+ {
+  "key": "nấu ăn",
+  "text": "nấu ăn"
+ },
+ {
+  "key": "cơm",
+  "text": "cơm"
+ },
+ {
+  "key": "sữa",
+  "text": "sữa"
+ },
+ {
+  "key": "bánh mì",
+  "text": "bánh mì"
+ },
+ {
+  "key": "chuối",
+  "text": "chuối"
+ },
+ {
+  "key": "kẹo",
+  "text": "kẹo"
+ },
+ {
+  "key": "bánh snack",
+  "text": "bánh snack"
+ },
+ {
+  "key": "đến lớp",
+  "text": "đến lớp"
+ },
+ {
+  "key": "chào cô",
+  "text": "chào cô"
+ },
+ {
+  "key": "xếp hàng",
+  "text": "xếp hàng"
+ },
+ {
+  "key": "rửa tay",
+  "text": "rửa tay"
+ },
+ {
+  "key": "đi vệ sinh",
+  "text": "đi vệ sinh"
+ },
+ {
+  "key": "ăn trưa",
+  "text": "ăn trưa"
+ },
+ {
+  "key": "ăn xế",
+  "text": "ăn xế"
+ },
+ {
+  "key": "ngủ trưa",
+  "text": "ngủ trưa"
+ },
+ {
+  "key": "ra chơi",
+  "text": "ra chơi"
+ },
+ {
+  "key": "thể dục",
+  "text": "thể dục"
+ },
+ {
+  "key": "hát",
+  "text": "hát"
+ },
+ {
+  "key": "đánh răng",
+  "text": "đánh răng"
+ },
+ {
+  "key": "tắm",
+  "text": "tắm"
+ },
+ {
+  "key": "mang giày",
+  "text": "mang giày"
+ },
+ {
+  "key": "về nhà",
+  "text": "về nhà"
+ },
+ {
+  "key": "ngồi yên",
+  "text": "ngồi yên"
+ },
+ {
+  "key": "quần áo",
+  "text": "quần áo"
+ },
+ {
+  "key": "đồ dùng cá nhân",
+  "text": "đồ dùng cá nhân"
+ },
+ {
+  "key": "lau cửa sổ",
+  "text": "lau cửa sổ"
+ },
+ {
+  "key": "thức dậy",
+  "text": "thức dậy"
+ },
+ {
+  "key": "mặc đồ",
+  "text": "mặc đồ"
+ },
+ {
+  "key": "ăn tối",
+  "text": "ăn tối"
+ },
+ {
+  "key": "xem tivi",
+  "text": "xem tivi"
+ },
+ {
+  "key": "đi ngủ",
+  "text": "đi ngủ"
+ },
+ {
+  "key": "cắt tóc",
+  "text": "cắt tóc"
+ },
+ {
+  "key": "kéo và lược",
+  "text": "kéo và lược"
+ },
+ {
+  "key": "soi gương",
+  "text": "soi gương"
+ },
+ {
+  "key": "khám bệnh",
+  "text": "khám bệnh"
+ },
+ {
+  "key": "ba",
+  "text": "ba"
+ },
+ {
+  "key": "mẹ",
+  "text": "mẹ"
+ },
+ {
+  "key": "ông",
+  "text": "ông"
+ },
+ {
+  "key": "bà",
+  "text": "bà"
+ },
+ {
+  "key": "anh",
+  "text": "anh"
+ },
+ {
+  "key": "chị",
+  "text": "chị"
+ },
+ {
+  "key": "em bé",
+  "text": "em bé"
+ },
+ {
+  "key": "cô giáo",
+  "text": "cô giáo"
+ },
+ {
+  "key": "bạn bè",
+  "text": "bạn bè"
+ },
+ {
+  "key": "trường học",
+  "text": "trường học"
+ },
+ {
+  "key": "siêu thị",
+  "text": "siêu thị"
+ },
+ {
+  "key": "công viên",
+  "text": "công viên"
+ },
+ {
+  "key": "bác sĩ",
+  "text": "bác sĩ"
+ },
+ {
+  "key": "tiệm cắt tóc",
+  "text": "tiệm cắt tóc"
+ },
+ {
+  "key": "mở vòi nước",
+  "text": "mở vòi nước"
+ },
+ {
+  "key": "làm ướt tay",
+  "text": "làm ướt tay"
+ },
+ {
+  "key": "lấy xà phòng",
+  "text": "lấy xà phòng"
+ },
+ {
+  "key": "chà tay",
+  "text": "chà tay"
+ },
+ {
+  "key": "xả sạch tay",
+  "text": "xả sạch tay"
+ },
+ {
+  "key": "khoá vòi nước",
+  "text": "khoá vòi nước"
+ },
+ {
+  "key": "lau khô tay",
+  "text": "lau khô tay"
+ },
+ {
+  "key": "lấy kem đánh răng",
+  "text": "lấy kem đánh răng"
+ },
+ {
+  "key": "súc miệng",
+  "text": "súc miệng"
+ },
+ {
+  "key": "lau miệng",
+  "text": "lau miệng"
+ },
+ {
+  "key": "mặc quần lót",
+  "text": "mặc quần lót"
+ },
+ {
+  "key": "mặc quần",
+  "text": "mặc quần"
+ },
+ {
+  "key": "mặc áo",
+  "text": "mặc áo"
+ },
+ {
+  "key": "mang vớ",
+  "text": "mang vớ"
+ },
+ {
+  "key": "kéo quần xuống",
+  "text": "kéo quần xuống"
+ },
+ {
+  "key": "ngồi bồn cầu",
+  "text": "ngồi bồn cầu"
+ },
+ {
+  "key": "lau bằng giấy",
+  "text": "lau bằng giấy"
+ },
+ {
+  "key": "xả nước bồn cầu",
+  "text": "xả nước bồn cầu"
+ },
+ {
+  "key": "kéo quần lên",
+  "text": "kéo quần lên"
+ },
+ {
+  "key": "há miệng",
+  "text": "há miệng"
+ },
+ {
+  "key": "sinh nhật",
+  "text": "sinh nhật"
+ },
+ {
+  "key": "ngày nghỉ học",
+  "text": "ngày nghỉ học"
+ },
+ {
+  "key": "ở nhà",
+  "text": "ở nhà"
+ },
+ {
+  "key": "đi chơi xa",
+  "text": "đi chơi xa"
+ },
+ {
+  "key": "đi biển",
+  "text": "đi biển"
+ },
+ {
+  "key": "về quê",
+  "text": "về quê"
+ },
+ {
+  "key": "tết",
+  "text": "Tết"
+ },
+ {
+  "key": "tiệc",
+  "text": "tiệc"
+ },
+ {
+  "key": "vui",
+  "text": "vui"
+ },
+ {
+  "key": "buồn",
+  "text": "buồn"
+ },
+ {
+  "key": "giận",
+  "text": "giận"
+ },
+ {
+  "key": "sợ",
+  "text": "sợ"
+ },
+ {
+  "key": "mệt",
+  "text": "mệt"
+ },
+ {
+  "key": "đau",
+  "text": "đau"
+ },
+ {
+  "key": "ngạc nhiên",
+  "text": "ngạc nhiên"
+ },
+ {
+  "key": "buồn ngủ",
+  "text": "buồn ngủ"
+ },
+ {
+  "key": "lo lắng",
+  "text": "lo lắng"
+ },
+ {
+  "key": "hít thở sâu",
+  "text": "hít thở sâu"
+ },
+ {
+  "key": "bình tĩnh lại",
+  "text": "bình tĩnh lại"
+ },
+ {
+  "key": "màu đỏ",
+  "text": "màu đỏ"
+ },
+ {
+  "key": "màu xanh dương",
+  "text": "màu xanh dương"
+ },
+ {
+  "key": "màu xanh lá",
+  "text": "màu xanh lá"
+ },
+ {
+  "key": "màu vàng",
+  "text": "màu vàng"
+ },
+ {
+  "key": "màu cam",
+  "text": "màu cam"
+ },
+ {
+  "key": "màu tím",
+  "text": "màu tím"
+ },
+ {
+  "key": "màu hồng",
+  "text": "màu hồng"
+ },
+ {
+  "key": "màu đen",
+  "text": "màu đen"
+ },
+ {
+  "key": "màu trắng",
+  "text": "màu trắng"
+ },
+ {
+  "key": "một",
+  "text": "một"
+ },
+ {
+  "key": "hai",
+  "text": "hai"
+ },
+ {
+  "key": "bốn",
+  "text": "bốn"
+ },
+ {
+  "key": "năm",
+  "text": "năm"
+ },
+ {
+  "key": "to",
+  "text": "to"
+ },
+ {
+  "key": "nhỏ",
+  "text": "nhỏ"
+ },
+ {
+  "key": "ở trên",
+  "text": "ở trên"
+ },
+ {
+  "key": "ở dưới",
+  "text": "ở dưới"
+ },
+ {
+  "key": "ở trong",
+  "text": "ở trong"
+ },
+ {
+  "key": "ở ngoài",
+  "text": "ở ngoài"
+ },
+ {
+  "key": "nhiều",
+  "text": "nhiều"
+ },
+ {
+  "key": "ít",
+  "text": "ít"
+ },
+ {
+  "key": "nóng",
+  "text": "nóng"
+ },
+ {
+  "key": "lạnh",
+  "text": "lạnh"
+ },
+ {
+  "key": "thơm",
+  "text": "thơm"
+ },
+ {
+  "key": "hôi",
+  "text": "hôi"
+ },
+ {
+  "key": "buổi trưa",
+  "text": "buổi trưa"
+ },
+ {
+  "key": "buổi tối",
+  "text": "buổi tối"
+ },
+ {
+  "key": "con chó",
+  "text": "con chó"
+ },
+ {
+  "key": "con mèo",
+  "text": "con mèo"
+ },
+ {
+  "key": "con cá",
+  "text": "con cá"
+ },
+ {
+  "key": "con gà",
+  "text": "con gà"
+ },
+ {
+  "key": "con chim",
+  "text": "con chim"
+ },
+ {
+  "key": "con voi",
+  "text": "con voi"
+ },
+ {
+  "key": "con heo",
+  "text": "con heo"
+ },
+ {
+  "key": "con vịt",
+  "text": "con vịt"
+ },
+ {
+  "key": "cái chảo",
+  "text": "cái chảo"
+ },
+ {
+  "key": "cái nồi",
+  "text": "cái nồi"
+ },
+ {
+  "key": "cái muỗng",
+  "text": "cái muỗng"
+ },
+ {
+  "key": "đôi đũa",
+  "text": "đôi đũa"
+ },
+ {
+  "key": "cái đĩa",
+  "text": "cái đĩa"
+ },
+ {
+  "key": "cái ly",
+  "text": "cái ly"
+ },
+ {
+  "key": "bồn tắm",
+  "text": "bồn tắm"
+ },
+ {
+  "key": "bồn cầu",
+  "text": "bồn cầu"
+ },
+ {
+  "key": "bàn chải",
+  "text": "bàn chải"
+ },
+ {
+  "key": "xà phòng",
+  "text": "xà phòng"
+ },
+ {
+  "key": "vòi sen",
+  "text": "vòi sen"
+ },
+ {
+  "key": "giấy vệ sinh",
+  "text": "giấy vệ sinh"
+ },
+ {
+  "key": "cái giường",
+  "text": "cái giường"
+ },
+ {
+  "key": "đồng hồ báo thức",
+  "text": "đồng hồ báo thức"
+ },
+ {
+  "key": "ti vi",
+  "text": "ti vi"
+ },
+ {
+  "key": "ghế sofa",
+  "text": "ghế sofa"
+ },
+ {
+  "key": "chậu cây",
+  "text": "chậu cây"
+ },
+ {
+  "key": "điện thoại",
+  "text": "điện thoại"
+ },
+ {
+  "key": "cái kéo",
+  "text": "cái kéo"
+ },
+ {
+  "key": "bút chì",
+  "text": "bút chì"
+ },
+ {
+  "key": "quyển sách",
+  "text": "quyển sách"
+ },
+ {
+  "key": "tờ báo",
+  "text": "tờ báo"
+ },
+ {
+  "key": "cái chuông",
+  "text": "cái chuông"
+ },
+ {
+  "key": "máy bay",
+  "text": "máy bay"
+ },
+ {
+  "key": "bông hoa",
+  "text": "bông hoa"
+ },
+ {
+  "key": "thùng rác",
+  "text": "thùng rác"
+ },
+ {
+  "key": "cầu vồng",
+  "text": "cầu vồng"
+ },
+ {
+  "key": "nước trái cây",
+  "text": "nước trái cây"
+ },
+ {
+  "key": "cái áo",
+  "text": "cái áo"
+ },
+ {
+  "key": "cái quần",
+  "text": "cái quần"
+ },
+ {
+  "key": "cái váy",
+  "text": "cái váy"
+ },
+ {
+  "key": "cái nón",
+  "text": "cái nón"
+ },
+ {
+  "key": "đôi giày",
+  "text": "đôi giày"
+ },
+ {
+  "key": "mắt",
+  "text": "mắt"
+ },
+ {
+  "key": "tai",
+  "text": "tai"
+ },
+ {
+  "key": "mũi",
+  "text": "mũi"
+ },
+ {
+  "key": "ngửi",
+  "text": "ngửi"
+ },
+ {
+  "key": "đúng rồi",
+  "text": "Đúng rồi!"
+ },
+ {
+  "key": "ồ ồ",
+  "text": "Ồ ồ."
+ },
+ {
+  "key": "đây nè",
+  "text": "Đây nè."
+ },
+ {
+  "key": "giỏi lắm",
+  "text": "Giỏi lắm!"
+ },
+ {
+  "key": "xong rồi",
+  "text": "Xong rồi!"
+ },
+ {
+  "key": "đầu tiên",
+  "text": "Đầu tiên"
+ },
+ {
+  "key": "sau đó",
+  "text": "Sau đó"
+ },
+ {
+  "key": "tiếp theo",
+  "text": "Tiếp theo"
+ },
+ {
+  "key": "bây giờ",
+  "text": "Bây giờ"
+ },
+ {
+  "key": "bây giờ được",
+  "text": "Bây giờ được"
+ },
+ {
+  "key": "chọn phần thưởng nào",
+  "text": "Chọn phần thưởng nào"
+ },
+ {
+  "key": "bắt đầu",
+  "text": "Bắt đầu"
+ },
+ {
+  "key": "hết truyện",
+  "text": "Hết truyện"
+ },
+ {
+  "key": "tôi muốn chơi xích đu",
+  "text": "Tôi muốn chơi xích đu"
+ },
+ {
+  "key": "cái nào không cùng nhóm",
+  "text": "Cái nào không cùng nhóm?"
+ },
+ {
+  "key": "phải không",
+  "text": "phải không?"
+ },
+ {
+  "key": "là",
+  "text": "là"
+ },
+ {
+  "key": "của",
+  "text": "của"
+ },
+ {
+  "key": "với",
+  "text": "với"
+ },
+ {
+  "key": "cho",
+  "text": "cho"
+ },
+ {
+  "key": "ở",
+  "text": "ở"
+ },
+ {
+  "key": "trên",
+  "text": "trên"
+ },
+ {
+  "key": "dưới",
+  "text": "dưới"
+ },
+ {
+  "key": "thì",
+  "text": "thì"
+ },
+ {
+  "key": "dùng",
+  "text": "dùng"
+ },
+ {
+  "key": "bước 1",
+  "text": "Bước 1"
+ },
+ {
+  "key": "bước 2",
+  "text": "Bước 2"
+ },
+ {
+  "key": "bước 3",
+  "text": "Bước 3"
+ },
+ {
+  "key": "bước 4",
+  "text": "Bước 4"
+ },
+ {
+  "key": "bước 5",
+  "text": "Bước 5"
+ },
+ {
+  "key": "bước 6",
+  "text": "Bước 6"
+ },
+ {
+  "key": "bước 7",
+  "text": "Bước 7"
+ },
+ {
+  "key": "bước 8",
+  "text": "Bước 8"
+ },
+ {
+  "key": "bước 9",
+  "text": "Bước 9"
+ },
+ {
+  "key": "bước 10",
+  "text": "Bước 10"
+ },
+ {
+  "key": "bước 11",
+  "text": "Bước 11"
+ },
+ {
+  "key": "bước 12",
+  "text": "Bước 12"
+ },
+ {
+  "key": "quả bóng ở đâu",
+  "text": "Quả bóng ở đâu?"
+ },
+ {
+  "key": "quả bóng ở trên cái bàn",
+  "text": "Quả bóng ở trên cái bàn"
+ },
+ {
+  "key": "quả bóng ở trên cái bàn phải không",
+  "text": "Quả bóng ở trên cái bàn, phải không?"
+ },
+ {
+  "key": "chạm vào hình quả bóng ở trên cái bàn",
+  "text": "Chạm vào hình quả bóng ở trên cái bàn"
+ },
+ {
+  "key": "quả bóng ở dưới cái bàn",
+  "text": "Quả bóng ở dưới cái bàn"
+ },
+ {
+  "key": "quả bóng ở dưới cái bàn phải không",
+  "text": "Quả bóng ở dưới cái bàn, phải không?"
+ },
+ {
+  "key": "chạm vào hình quả bóng ở dưới cái bàn",
+  "text": "Chạm vào hình quả bóng ở dưới cái bàn"
+ },
+ {
+  "key": "quả bóng ở trên cái ghế",
+  "text": "Quả bóng ở trên cái ghế"
+ },
+ {
+  "key": "quả bóng ở trên cái ghế phải không",
+  "text": "Quả bóng ở trên cái ghế, phải không?"
+ },
+ {
+  "key": "chạm vào hình quả bóng ở trên cái ghế",
+  "text": "Chạm vào hình quả bóng ở trên cái ghế"
+ },
+ {
+  "key": "quả bóng ở dưới cái ghế",
+  "text": "Quả bóng ở dưới cái ghế"
+ },
+ {
+  "key": "quả bóng ở dưới cái ghế phải không",
+  "text": "Quả bóng ở dưới cái ghế, phải không?"
+ },
+ {
+  "key": "chạm vào hình quả bóng ở dưới cái ghế",
+  "text": "Chạm vào hình quả bóng ở dưới cái ghế"
+ },
+ {
+  "key": "con gấu bông ở đâu",
+  "text": "Con gấu bông ở đâu?"
+ },
+ {
+  "key": "con gấu bông ở trên cái bàn",
+  "text": "Con gấu bông ở trên cái bàn"
+ },
+ {
+  "key": "con gấu bông ở trên cái bàn phải không",
+  "text": "Con gấu bông ở trên cái bàn, phải không?"
+ },
+ {
+  "key": "chạm vào hình con gấu bông ở trên cái bàn",
+  "text": "Chạm vào hình con gấu bông ở trên cái bàn"
+ },
+ {
+  "key": "con gấu bông ở dưới cái bàn",
+  "text": "Con gấu bông ở dưới cái bàn"
+ },
+ {
+  "key": "con gấu bông ở dưới cái bàn phải không",
+  "text": "Con gấu bông ở dưới cái bàn, phải không?"
+ },
+ {
+  "key": "chạm vào hình con gấu bông ở dưới cái bàn",
+  "text": "Chạm vào hình con gấu bông ở dưới cái bàn"
+ },
+ {
+  "key": "con gấu bông ở trên cái ghế",
+  "text": "Con gấu bông ở trên cái ghế"
+ },
+ {
+  "key": "con gấu bông ở trên cái ghế phải không",
+  "text": "Con gấu bông ở trên cái ghế, phải không?"
+ },
+ {
+  "key": "chạm vào hình con gấu bông ở trên cái ghế",
+  "text": "Chạm vào hình con gấu bông ở trên cái ghế"
+ },
+ {
+  "key": "con gấu bông ở dưới cái ghế",
+  "text": "Con gấu bông ở dưới cái ghế"
+ },
+ {
+  "key": "con gấu bông ở dưới cái ghế phải không",
+  "text": "Con gấu bông ở dưới cái ghế, phải không?"
+ },
+ {
+  "key": "chạm vào hình con gấu bông ở dưới cái ghế",
+  "text": "Chạm vào hình con gấu bông ở dưới cái ghế"
+ },
+ {
+  "key": "chiếc xe ở đâu",
+  "text": "Chiếc xe ở đâu?"
+ },
+ {
+  "key": "chiếc xe ở trên cái bàn",
+  "text": "Chiếc xe ở trên cái bàn"
+ },
+ {
+  "key": "chiếc xe ở trên cái bàn phải không",
+  "text": "Chiếc xe ở trên cái bàn, phải không?"
+ },
+ {
+  "key": "chạm vào hình chiếc xe ở trên cái bàn",
+  "text": "Chạm vào hình chiếc xe ở trên cái bàn"
+ },
+ {
+  "key": "chiếc xe ở dưới cái bàn",
+  "text": "Chiếc xe ở dưới cái bàn"
+ },
+ {
+  "key": "chiếc xe ở dưới cái bàn phải không",
+  "text": "Chiếc xe ở dưới cái bàn, phải không?"
+ },
+ {
+  "key": "chạm vào hình chiếc xe ở dưới cái bàn",
+  "text": "Chạm vào hình chiếc xe ở dưới cái bàn"
+ },
+ {
+  "key": "chiếc xe ở trên cái ghế",
+  "text": "Chiếc xe ở trên cái ghế"
+ },
+ {
+  "key": "chiếc xe ở trên cái ghế phải không",
+  "text": "Chiếc xe ở trên cái ghế, phải không?"
+ },
+ {
+  "key": "chạm vào hình chiếc xe ở trên cái ghế",
+  "text": "Chạm vào hình chiếc xe ở trên cái ghế"
+ },
+ {
+  "key": "chiếc xe ở dưới cái ghế",
+  "text": "Chiếc xe ở dưới cái ghế"
+ },
+ {
+  "key": "chiếc xe ở dưới cái ghế phải không",
+  "text": "Chiếc xe ở dưới cái ghế, phải không?"
+ },
+ {
+  "key": "chạm vào hình chiếc xe ở dưới cái ghế",
+  "text": "Chạm vào hình chiếc xe ở dưới cái ghế"
+ },
+ {
+  "key": "quả chuối ở đâu",
+  "text": "Quả chuối ở đâu?"
+ },
+ {
+  "key": "quả chuối ở trên cái bàn",
+  "text": "Quả chuối ở trên cái bàn"
+ },
+ {
+  "key": "quả chuối ở trên cái bàn phải không",
+  "text": "Quả chuối ở trên cái bàn, phải không?"
+ },
+ {
+  "key": "chạm vào hình quả chuối ở trên cái bàn",
+  "text": "Chạm vào hình quả chuối ở trên cái bàn"
+ },
+ {
+  "key": "quả chuối ở dưới cái bàn",
+  "text": "Quả chuối ở dưới cái bàn"
+ },
+ {
+  "key": "quả chuối ở dưới cái bàn phải không",
+  "text": "Quả chuối ở dưới cái bàn, phải không?"
+ },
+ {
+  "key": "chạm vào hình quả chuối ở dưới cái bàn",
+  "text": "Chạm vào hình quả chuối ở dưới cái bàn"
+ },
+ {
+  "key": "quả chuối ở trên cái ghế",
+  "text": "Quả chuối ở trên cái ghế"
+ },
+ {
+  "key": "quả chuối ở trên cái ghế phải không",
+  "text": "Quả chuối ở trên cái ghế, phải không?"
+ },
+ {
+  "key": "chạm vào hình quả chuối ở trên cái ghế",
+  "text": "Chạm vào hình quả chuối ở trên cái ghế"
+ },
+ {
+  "key": "quả chuối ở dưới cái ghế",
+  "text": "Quả chuối ở dưới cái ghế"
+ },
+ {
+  "key": "quả chuối ở dưới cái ghế phải không",
+  "text": "Quả chuối ở dưới cái ghế, phải không?"
+ },
+ {
+  "key": "chạm vào hình quả chuối ở dưới cái ghế",
+  "text": "Chạm vào hình quả chuối ở dưới cái ghế"
+ },
+ {
+  "key": "quả bóng ở trong cái hộp",
+  "text": "Quả bóng ở trong cái hộp"
+ },
+ {
+  "key": "quả bóng ở trong cái hộp phải không",
+  "text": "Quả bóng ở trong cái hộp, phải không?"
+ },
+ {
+  "key": "chạm vào hình quả bóng ở trong cái hộp",
+  "text": "Chạm vào hình quả bóng ở trong cái hộp"
+ },
+ {
+  "key": "quả bóng ở ngoài cái hộp",
+  "text": "Quả bóng ở ngoài cái hộp"
+ },
+ {
+  "key": "quả bóng ở ngoài cái hộp phải không",
+  "text": "Quả bóng ở ngoài cái hộp, phải không?"
+ },
+ {
+  "key": "chạm vào hình quả bóng ở ngoài cái hộp",
+  "text": "Chạm vào hình quả bóng ở ngoài cái hộp"
+ },
+ {
+  "key": "con gấu bông ở trong cái hộp",
+  "text": "Con gấu bông ở trong cái hộp"
+ },
+ {
+  "key": "con gấu bông ở trong cái hộp phải không",
+  "text": "Con gấu bông ở trong cái hộp, phải không?"
+ },
+ {
+  "key": "chạm vào hình con gấu bông ở trong cái hộp",
+  "text": "Chạm vào hình con gấu bông ở trong cái hộp"
+ },
+ {
+  "key": "con gấu bông ở ngoài cái hộp",
+  "text": "Con gấu bông ở ngoài cái hộp"
+ },
+ {
+  "key": "con gấu bông ở ngoài cái hộp phải không",
+  "text": "Con gấu bông ở ngoài cái hộp, phải không?"
+ },
+ {
+  "key": "chạm vào hình con gấu bông ở ngoài cái hộp",
+  "text": "Chạm vào hình con gấu bông ở ngoài cái hộp"
+ },
+ {
+  "key": "chiếc xe ở trong cái hộp",
+  "text": "Chiếc xe ở trong cái hộp"
+ },
+ {
+  "key": "chiếc xe ở trong cái hộp phải không",
+  "text": "Chiếc xe ở trong cái hộp, phải không?"
+ },
+ {
+  "key": "chạm vào hình chiếc xe ở trong cái hộp",
+  "text": "Chạm vào hình chiếc xe ở trong cái hộp"
+ },
+ {
+  "key": "chiếc xe ở ngoài cái hộp",
+  "text": "Chiếc xe ở ngoài cái hộp"
+ },
+ {
+  "key": "chiếc xe ở ngoài cái hộp phải không",
+  "text": "Chiếc xe ở ngoài cái hộp, phải không?"
+ },
+ {
+  "key": "chạm vào hình chiếc xe ở ngoài cái hộp",
+  "text": "Chạm vào hình chiếc xe ở ngoài cái hộp"
+ },
+ {
+  "key": "quả chuối ở trong cái hộp",
+  "text": "Quả chuối ở trong cái hộp"
+ },
+ {
+  "key": "quả chuối ở trong cái hộp phải không",
+  "text": "Quả chuối ở trong cái hộp, phải không?"
+ },
+ {
+  "key": "chạm vào hình quả chuối ở trong cái hộp",
+  "text": "Chạm vào hình quả chuối ở trong cái hộp"
+ },
+ {
+  "key": "quả chuối ở ngoài cái hộp",
+  "text": "Quả chuối ở ngoài cái hộp"
+ },
+ {
+  "key": "quả chuối ở ngoài cái hộp phải không",
+  "text": "Quả chuối ở ngoài cái hộp, phải không?"
+ },
+ {
+  "key": "chạm vào hình quả chuối ở ngoài cái hộp",
+  "text": "Chạm vào hình quả chuối ở ngoài cái hộp"
+ },
+ {
+  "key": "quả bóng này to hay nhỏ",
+  "text": "Quả bóng này to hay nhỏ?"
+ },
+ {
+  "key": "quả bóng này to",
+  "text": "Quả bóng này to"
+ },
+ {
+  "key": "quả bóng này to phải không",
+  "text": "Quả bóng này to, phải không?"
+ },
+ {
+  "key": "chạm vào quả bóng to",
+  "text": "Chạm vào quả bóng to"
+ },
+ {
+  "key": "quả bóng này nhỏ",
+  "text": "Quả bóng này nhỏ"
+ },
+ {
+  "key": "quả bóng này nhỏ phải không",
+  "text": "Quả bóng này nhỏ, phải không?"
+ },
+ {
+  "key": "chạm vào quả bóng nhỏ",
+  "text": "Chạm vào quả bóng nhỏ"
+ },
+ {
+  "key": "con gấu bông này to hay nhỏ",
+  "text": "Con gấu bông này to hay nhỏ?"
+ },
+ {
+  "key": "con gấu bông này to",
+  "text": "Con gấu bông này to"
+ },
+ {
+  "key": "con gấu bông này to phải không",
+  "text": "Con gấu bông này to, phải không?"
+ },
+ {
+  "key": "chạm vào con gấu bông to",
+  "text": "Chạm vào con gấu bông to"
+ },
+ {
+  "key": "con gấu bông này nhỏ",
+  "text": "Con gấu bông này nhỏ"
+ },
+ {
+  "key": "con gấu bông này nhỏ phải không",
+  "text": "Con gấu bông này nhỏ, phải không?"
+ },
+ {
+  "key": "chạm vào con gấu bông nhỏ",
+  "text": "Chạm vào con gấu bông nhỏ"
+ },
+ {
+  "key": "chiếc xe này to hay nhỏ",
+  "text": "Chiếc xe này to hay nhỏ?"
+ },
+ {
+  "key": "chiếc xe này to",
+  "text": "Chiếc xe này to"
+ },
+ {
+  "key": "chiếc xe này to phải không",
+  "text": "Chiếc xe này to, phải không?"
+ },
+ {
+  "key": "chạm vào chiếc xe to",
+  "text": "Chạm vào chiếc xe to"
+ },
+ {
+  "key": "chiếc xe này nhỏ",
+  "text": "Chiếc xe này nhỏ"
+ },
+ {
+  "key": "chiếc xe này nhỏ phải không",
+  "text": "Chiếc xe này nhỏ, phải không?"
+ },
+ {
+  "key": "chạm vào chiếc xe nhỏ",
+  "text": "Chạm vào chiếc xe nhỏ"
+ },
+ {
+  "key": "quả chuối này to hay nhỏ",
+  "text": "Quả chuối này to hay nhỏ?"
+ },
+ {
+  "key": "quả chuối này to",
+  "text": "Quả chuối này to"
+ },
+ {
+  "key": "quả chuối này to phải không",
+  "text": "Quả chuối này to, phải không?"
+ },
+ {
+  "key": "chạm vào quả chuối to",
+  "text": "Chạm vào quả chuối to"
+ },
+ {
+  "key": "quả chuối này nhỏ",
+  "text": "Quả chuối này nhỏ"
+ },
+ {
+  "key": "quả chuối này nhỏ phải không",
+  "text": "Quả chuối này nhỏ, phải không?"
+ },
+ {
+  "key": "chạm vào quả chuối nhỏ",
+  "text": "Chạm vào quả chuối nhỏ"
+ },
+ {
+  "key": "đĩa này có nhiều hay ít táo",
+  "text": "Đĩa này có nhiều hay ít táo?"
+ },
+ {
+  "key": "đĩa này có nhiều táo",
+  "text": "Đĩa này có nhiều táo"
+ },
+ {
+  "key": "đĩa này có nhiều táo phải không",
+  "text": "Đĩa này có nhiều táo, phải không?"
+ },
+ {
+  "key": "chạm vào đĩa có nhiều táo",
+  "text": "Chạm vào đĩa có nhiều táo"
+ },
+ {
+  "key": "đĩa này có ít táo",
+  "text": "Đĩa này có ít táo"
+ },
+ {
+  "key": "đĩa này có ít táo phải không",
+  "text": "Đĩa này có ít táo, phải không?"
+ },
+ {
+  "key": "chạm vào đĩa có ít táo",
+  "text": "Chạm vào đĩa có ít táo"
+ },
+ {
+  "key": "bạn này đang thấy thế nào",
+  "text": "Bạn này đang thấy thế nào?"
+ },
+ {
+  "key": "bạn này đang vui",
+  "text": "Bạn này đang vui"
+ },
+ {
+  "key": "bạn này đang vui phải không",
+  "text": "Bạn này đang vui, phải không?"
+ },
+ {
+  "key": "chạm vào bạn đang vui",
+  "text": "Chạm vào bạn đang vui"
+ },
+ {
+  "key": "bạn này đang buồn",
+  "text": "Bạn này đang buồn"
+ },
+ {
+  "key": "bạn này đang buồn phải không",
+  "text": "Bạn này đang buồn, phải không?"
+ },
+ {
+  "key": "chạm vào bạn đang buồn",
+  "text": "Chạm vào bạn đang buồn"
+ },
+ {
+  "key": "bạn nào đang ăn",
+  "text": "Bạn nào đang ăn?"
+ },
+ {
+  "key": "bạn đang ăn",
+  "text": "Bạn đang ăn"
+ },
+ {
+  "key": "bạn nào đang uống",
+  "text": "Bạn nào đang uống?"
+ },
+ {
+  "key": "bạn đang uống",
+  "text": "Bạn đang uống"
+ },
+ {
+  "key": "bạn nào đang ngủ",
+  "text": "Bạn nào đang ngủ?"
+ },
+ {
+  "key": "bạn đang ngủ",
+  "text": "Bạn đang ngủ"
+ },
+ {
+  "key": "ngủ",
+  "text": "ngủ"
+ },
+ {
+  "key": "bạn nào đang nhảy",
+  "text": "Bạn nào đang nhảy?"
+ },
+ {
+  "key": "bạn đang nhảy",
+  "text": "Bạn đang nhảy"
+ },
+ {
+  "key": "bạn nào đang đi bộ",
+  "text": "Bạn nào đang đi bộ?"
+ },
+ {
+  "key": "bạn đang đi bộ",
+  "text": "Bạn đang đi bộ"
+ },
+ {
+  "key": "bạn nào đang bơi",
+  "text": "Bạn nào đang bơi?"
+ },
+ {
+  "key": "bạn đang bơi",
+  "text": "Bạn đang bơi"
+ },
+ {
+  "key": "bạn nào đang leo",
+  "text": "Bạn nào đang leo?"
+ },
+ {
+  "key": "bạn đang leo",
+  "text": "Bạn đang leo"
+ },
+ {
+  "key": "bạn nào đang hát",
+  "text": "Bạn nào đang hát?"
+ },
+ {
+  "key": "bạn đang hát",
+  "text": "Bạn đang hát"
+ },
+ {
+  "key": "bạn nào đang đọc sách",
+  "text": "Bạn nào đang đọc sách?"
+ },
+ {
+  "key": "bạn đang đọc sách",
+  "text": "Bạn đang đọc sách"
+ },
+ {
+  "key": "bạn nào đang tắm",
+  "text": "Bạn nào đang tắm?"
+ },
+ {
+  "key": "bạn đang tắm",
+  "text": "Bạn đang tắm"
+ },
+ {
+  "key": "bạn nào đang đá bóng",
+  "text": "Bạn nào đang đá bóng?"
+ },
+ {
+  "key": "bạn đang đá bóng",
+  "text": "Bạn đang đá bóng"
+ },
+ {
+  "key": "bạn nào đang vẽ",
+  "text": "Bạn nào đang vẽ?"
+ },
+ {
+  "key": "bạn đang vẽ",
+  "text": "Bạn đang vẽ"
+ },
+ {
+  "key": "bạn nào đang viết",
+  "text": "Bạn nào đang viết?"
+ },
+ {
+  "key": "bạn đang viết",
+  "text": "Bạn đang viết"
+ },
+ {
+  "key": "bạn nào đang nấu ăn",
+  "text": "Bạn nào đang nấu ăn?"
+ },
+ {
+  "key": "bạn đang nấu ăn",
+  "text": "Bạn đang nấu ăn"
+ },
+ {
+  "key": "bạn nào đang rửa tay",
+  "text": "Bạn nào đang rửa tay?"
+ },
+ {
+  "key": "bạn đang rửa tay",
+  "text": "Bạn đang rửa tay"
+ },
+ {
+  "key": "cái nào to",
+  "text": "Cái nào to?"
+ },
+ {
+  "key": "cái này to",
+  "text": "Cái này to"
+ },
+ {
+  "key": "cái nào nhỏ",
+  "text": "Cái nào nhỏ?"
+ },
+ {
+  "key": "cái này nhỏ",
+  "text": "Cái này nhỏ"
+ },
+ {
+  "key": "hình nào nhiều",
+  "text": "Hình nào nhiều?"
+ },
+ {
+  "key": "hình này nhiều",
+  "text": "Hình này nhiều"
+ },
+ {
+  "key": "hình nào ít",
+  "text": "Hình nào ít?"
+ },
+ {
+  "key": "hình này ít",
+  "text": "Hình này ít"
+ },
+ {
+  "key": "bạn nào đang vui",
+  "text": "Bạn nào đang vui?"
+ },
+ {
+  "key": "bạn nào đang buồn",
+  "text": "Bạn nào đang buồn?"
+ },
+ {
+  "key": "cái nào nóng",
+  "text": "Cái nào nóng?"
+ },
+ {
+  "key": "cái này nóng",
+  "text": "Cái này nóng"
+ },
+ {
+  "key": "cái nào lạnh",
+  "text": "Cái nào lạnh?"
+ },
+ {
+  "key": "cái này lạnh",
+  "text": "Cái này lạnh"
+ },
+ {
+  "key": "đồ ăn",
+  "text": "đồ ăn"
+ },
+ {
+  "key": "đồ uống",
+  "text": "đồ uống"
+ },
+ {
+  "key": "đồ chơi",
+  "text": "đồ chơi"
+ },
+ {
+  "key": "cơm thuộc nhóm nào",
+  "text": "Cơm thuộc nhóm nào?"
+ },
+ {
+  "key": "cơm là đồ ăn",
+  "text": "Cơm là đồ ăn"
+ },
+ {
+  "key": "chuối thuộc nhóm nào",
+  "text": "Chuối thuộc nhóm nào?"
+ },
+ {
+  "key": "chuối là đồ ăn",
+  "text": "Chuối là đồ ăn"
+ },
+ {
+  "key": "bánh mì thuộc nhóm nào",
+  "text": "Bánh mì thuộc nhóm nào?"
+ },
+ {
+  "key": "bánh mì là đồ ăn",
+  "text": "Bánh mì là đồ ăn"
+ },
+ {
+  "key": "bánh thuộc nhóm nào",
+  "text": "Bánh thuộc nhóm nào?"
+ },
+ {
+  "key": "bánh là đồ ăn",
+  "text": "Bánh là đồ ăn"
+ },
+ {
+  "key": "kẹo thuộc nhóm nào",
+  "text": "Kẹo thuộc nhóm nào?"
+ },
+ {
+  "key": "kẹo là đồ ăn",
+  "text": "Kẹo là đồ ăn"
+ },
+ {
+  "key": "bánh snack thuộc nhóm nào",
+  "text": "Bánh snack thuộc nhóm nào?"
+ },
+ {
+  "key": "bánh snack là đồ ăn",
+  "text": "Bánh snack là đồ ăn"
+ },
+ {
+  "key": "sữa thuộc nhóm nào",
+  "text": "Sữa thuộc nhóm nào?"
+ },
+ {
+  "key": "sữa là đồ uống",
+  "text": "Sữa là đồ uống"
+ },
+ {
+  "key": "nước",
+  "text": "nước"
+ },
+ {
+  "key": "nước thuộc nhóm nào",
+  "text": "Nước thuộc nhóm nào?"
+ },
+ {
+  "key": "nước là đồ uống",
+  "text": "Nước là đồ uống"
+ },
+ {
+  "key": "nước trái cây thuộc nhóm nào",
+  "text": "Nước trái cây thuộc nhóm nào?"
+ },
+ {
+  "key": "nước trái cây là đồ uống",
+  "text": "Nước trái cây là đồ uống"
+ },
+ {
+  "key": "quả bóng thuộc nhóm nào",
+  "text": "Quả bóng thuộc nhóm nào?"
+ },
+ {
+  "key": "quả bóng là đồ chơi",
+  "text": "Quả bóng là đồ chơi"
+ },
+ {
+  "key": "xe đồ chơi thuộc nhóm nào",
+  "text": "Xe đồ chơi thuộc nhóm nào?"
+ },
+ {
+  "key": "xe đồ chơi là đồ chơi",
+  "text": "Xe đồ chơi là đồ chơi"
+ },
+ {
+  "key": "gấu bông",
+  "text": "gấu bông"
+ },
+ {
+  "key": "gấu bông thuộc nhóm nào",
+  "text": "Gấu bông thuộc nhóm nào?"
+ },
+ {
+  "key": "gấu bông là đồ chơi",
+  "text": "Gấu bông là đồ chơi"
+ },
+ {
+  "key": "xếp khối thuộc nhóm nào",
+  "text": "Xếp khối thuộc nhóm nào?"
+ },
+ {
+  "key": "xếp khối là đồ chơi",
+  "text": "Xếp khối là đồ chơi"
+ },
+ {
+  "key": "chồng vòng thuộc nhóm nào",
+  "text": "Chồng vòng thuộc nhóm nào?"
+ },
+ {
+  "key": "chồng vòng là đồ chơi",
+  "text": "Chồng vòng là đồ chơi"
+ },
+ {
+  "key": "con chó thuộc nhóm nào",
+  "text": "Con chó thuộc nhóm nào?"
+ },
+ {
+  "key": "con chó là con vật",
+  "text": "Con chó là con vật"
+ },
+ {
+  "key": "con mèo thuộc nhóm nào",
+  "text": "Con mèo thuộc nhóm nào?"
+ },
+ {
+  "key": "con mèo là con vật",
+  "text": "Con mèo là con vật"
+ },
+ {
+  "key": "con cá thuộc nhóm nào",
+  "text": "Con cá thuộc nhóm nào?"
+ },
+ {
+  "key": "con cá là con vật",
+  "text": "Con cá là con vật"
+ },
+ {
+  "key": "con gà thuộc nhóm nào",
+  "text": "Con gà thuộc nhóm nào?"
+ },
+ {
+  "key": "con gà là con vật",
+  "text": "Con gà là con vật"
+ },
+ {
+  "key": "con chim thuộc nhóm nào",
+  "text": "Con chim thuộc nhóm nào?"
+ },
+ {
+  "key": "con chim là con vật",
+  "text": "Con chim là con vật"
+ },
+ {
+  "key": "con voi thuộc nhóm nào",
+  "text": "Con voi thuộc nhóm nào?"
+ },
+ {
+  "key": "con voi là con vật",
+  "text": "Con voi là con vật"
+ },
+ {
+  "key": "con heo thuộc nhóm nào",
+  "text": "Con heo thuộc nhóm nào?"
+ },
+ {
+  "key": "con heo là con vật",
+  "text": "Con heo là con vật"
+ },
+ {
+  "key": "con vịt thuộc nhóm nào",
+  "text": "Con vịt thuộc nhóm nào?"
+ },
+ {
+  "key": "con vịt là con vật",
+  "text": "Con vịt là con vật"
+ },
+ {
+  "key": "đôi vớ",
+  "text": "đôi vớ"
+ },
+ {
+  "key": "đôi vớ thuộc nhóm nào",
+  "text": "Đôi vớ thuộc nhóm nào?"
+ },
+ {
+  "key": "đôi vớ là quần áo",
+  "text": "Đôi vớ là quần áo"
+ },
+ {
+  "key": "cái áo thuộc nhóm nào",
+  "text": "Cái áo thuộc nhóm nào?"
+ },
+ {
+  "key": "cái áo là quần áo",
+  "text": "Cái áo là quần áo"
+ },
+ {
+  "key": "cái quần thuộc nhóm nào",
+  "text": "Cái quần thuộc nhóm nào?"
+ },
+ {
+  "key": "cái quần là quần áo",
+  "text": "Cái quần là quần áo"
+ },
+ {
+  "key": "cái váy thuộc nhóm nào",
+  "text": "Cái váy thuộc nhóm nào?"
+ },
+ {
+  "key": "cái váy là quần áo",
+  "text": "Cái váy là quần áo"
+ },
+ {
+  "key": "cái nón thuộc nhóm nào",
+  "text": "Cái nón thuộc nhóm nào?"
+ },
+ {
+  "key": "cái nón là quần áo",
+  "text": "Cái nón là quần áo"
+ },
+ {
+  "key": "đôi giày thuộc nhóm nào",
+  "text": "Đôi giày thuộc nhóm nào?"
+ },
+ {
+  "key": "đôi giày là quần áo",
+  "text": "Đôi giày là quần áo"
+ },
+ {
+  "key": "nhà bếp",
+  "text": "nhà bếp"
+ },
+ {
+  "key": "phòng tắm",
+  "text": "phòng tắm"
+ },
+ {
+  "key": "phòng ngủ",
+  "text": "phòng ngủ"
+ },
+ {
+  "key": "phòng khách",
+  "text": "phòng khách"
+ },
+ {
+  "key": "cái chảo để ở đâu",
+  "text": "Cái chảo để ở đâu?"
+ },
+ {
+  "key": "cái chảo để ở nhà bếp",
+  "text": "Cái chảo để ở nhà bếp"
+ },
+ {
+  "key": "cái nồi để ở đâu",
+  "text": "Cái nồi để ở đâu?"
+ },
+ {
+  "key": "cái nồi để ở nhà bếp",
+  "text": "Cái nồi để ở nhà bếp"
+ },
+ {
+  "key": "cái muỗng để ở đâu",
+  "text": "Cái muỗng để ở đâu?"
+ },
+ {
+  "key": "cái muỗng để ở nhà bếp",
+  "text": "Cái muỗng để ở nhà bếp"
+ },
+ {
+  "key": "đôi đũa để ở đâu",
+  "text": "Đôi đũa để ở đâu?"
+ },
+ {
+  "key": "đôi đũa để ở nhà bếp",
+  "text": "Đôi đũa để ở nhà bếp"
+ },
+ {
+  "key": "cái đĩa để ở đâu",
+  "text": "Cái đĩa để ở đâu?"
+ },
+ {
+  "key": "cái đĩa để ở nhà bếp",
+  "text": "Cái đĩa để ở nhà bếp"
+ },
+ {
+  "key": "cái ly để ở đâu",
+  "text": "Cái ly để ở đâu?"
+ },
+ {
+  "key": "cái ly để ở nhà bếp",
+  "text": "Cái ly để ở nhà bếp"
+ },
+ {
+  "key": "bồn cầu để ở đâu",
+  "text": "Bồn cầu để ở đâu?"
+ },
+ {
+  "key": "bồn cầu để ở phòng tắm",
+  "text": "Bồn cầu để ở phòng tắm"
+ },
+ {
+  "key": "bàn chải để ở đâu",
+  "text": "Bàn chải để ở đâu?"
+ },
+ {
+  "key": "bàn chải để ở phòng tắm",
+  "text": "Bàn chải để ở phòng tắm"
+ },
+ {
+  "key": "xà phòng để ở đâu",
+  "text": "Xà phòng để ở đâu?"
+ },
+ {
+  "key": "xà phòng để ở phòng tắm",
+  "text": "Xà phòng để ở phòng tắm"
+ },
+ {
+  "key": "vòi sen để ở đâu",
+  "text": "Vòi sen để ở đâu?"
+ },
+ {
+  "key": "vòi sen để ở phòng tắm",
+  "text": "Vòi sen để ở phòng tắm"
+ },
+ {
+  "key": "giấy vệ sinh để ở đâu",
+  "text": "Giấy vệ sinh để ở đâu?"
+ },
+ {
+  "key": "giấy vệ sinh để ở phòng tắm",
+  "text": "Giấy vệ sinh để ở phòng tắm"
+ },
+ {
+  "key": "khăn tắm",
+  "text": "khăn tắm"
+ },
+ {
+  "key": "khăn tắm để ở đâu",
+  "text": "Khăn tắm để ở đâu?"
+ },
+ {
+  "key": "khăn tắm để ở phòng tắm",
+  "text": "Khăn tắm để ở phòng tắm"
+ },
+ {
+  "key": "cái giường để ở đâu",
+  "text": "Cái giường để ở đâu?"
+ },
+ {
+  "key": "cái giường để ở phòng ngủ",
+  "text": "Cái giường để ở phòng ngủ"
+ },
+ {
+  "key": "gấu bông để ở đâu",
+  "text": "Gấu bông để ở đâu?"
+ },
+ {
+  "key": "gấu bông để ở phòng ngủ",
+  "text": "Gấu bông để ở phòng ngủ"
+ },
+ {
+  "key": "đồng hồ báo thức để ở đâu",
+  "text": "Đồng hồ báo thức để ở đâu?"
+ },
+ {
+  "key": "đồng hồ báo thức để ở phòng ngủ",
+  "text": "Đồng hồ báo thức để ở phòng ngủ"
+ },
+ {
+  "key": "quần áo để ở đâu",
+  "text": "Quần áo để ở đâu?"
+ },
+ {
+  "key": "quần áo để ở phòng ngủ",
+  "text": "Quần áo để ở phòng ngủ"
+ },
+ {
+  "key": "ti vi để ở đâu",
+  "text": "Ti vi để ở đâu?"
+ },
+ {
+  "key": "ti vi để ở phòng khách",
+  "text": "Ti vi để ở phòng khách"
+ },
+ {
+  "key": "ghế sofa để ở đâu",
+  "text": "Ghế sofa để ở đâu?"
+ },
+ {
+  "key": "ghế sofa để ở phòng khách",
+  "text": "Ghế sofa để ở phòng khách"
+ },
+ {
+  "key": "chậu cây để ở đâu",
+  "text": "Chậu cây để ở đâu?"
+ },
+ {
+  "key": "chậu cây để ở phòng khách",
+  "text": "Chậu cây để ở phòng khách"
+ },
+ {
+  "key": "điện thoại để ở đâu",
+  "text": "Điện thoại để ở đâu?"
+ },
+ {
+  "key": "điện thoại để ở phòng khách",
+  "text": "Điện thoại để ở phòng khách"
+ },
+ {
+  "key": "cái ly dùng để làm gì",
+  "text": "Cái ly dùng để làm gì?"
+ },
+ {
+  "key": "cái ly dùng để uống",
+  "text": "Cái ly dùng để uống"
+ },
+ {
+  "key": "cái kéo dùng để làm gì",
+  "text": "Cái kéo dùng để làm gì?"
+ },
+ {
+  "key": "cái kéo dùng để cắt",
+  "text": "Cái kéo dùng để cắt"
+ },
+ {
+  "key": "cắt",
+  "text": "cắt"
+ },
+ {
+  "key": "bàn chải dùng để làm gì",
+  "text": "Bàn chải dùng để làm gì?"
+ },
+ {
+  "key": "bàn chải dùng để đánh răng",
+  "text": "Bàn chải dùng để đánh răng"
+ },
+ {
+  "key": "xà phòng dùng để làm gì",
+  "text": "Xà phòng dùng để làm gì?"
+ },
+ {
+  "key": "xà phòng dùng để rửa tay",
+  "text": "Xà phòng dùng để rửa tay"
+ },
+ {
+  "key": "cái giường dùng để làm gì",
+  "text": "Cái giường dùng để làm gì?"
+ },
+ {
+  "key": "cái giường dùng để ngủ",
+  "text": "Cái giường dùng để ngủ"
+ },
+ {
+  "key": "quyển sách dùng để làm gì",
+  "text": "Quyển sách dùng để làm gì?"
+ },
+ {
+  "key": "quyển sách dùng để đọc",
+  "text": "Quyển sách dùng để đọc"
+ },
+ {
+  "key": "đọc",
+  "text": "đọc"
+ },
+ {
+  "key": "bút chì dùng để làm gì",
+  "text": "Bút chì dùng để làm gì?"
+ },
+ {
+  "key": "bút chì dùng để viết",
+  "text": "Bút chì dùng để viết"
+ },
+ {
+  "key": "cái muỗng dùng để làm gì",
+  "text": "Cái muỗng dùng để làm gì?"
+ },
+ {
+  "key": "cái muỗng dùng để ăn",
+  "text": "Cái muỗng dùng để ăn"
+ },
+ {
+  "key": "đôi giày dùng để làm gì",
+  "text": "Đôi giày dùng để làm gì?"
+ },
+ {
+  "key": "đôi giày dùng để mang vào chân",
+  "text": "Đôi giày dùng để mang vào chân"
+ },
+ {
+  "key": "mang vào chân",
+  "text": "mang vào chân"
+ },
+ {
+  "key": "ti vi dùng để làm gì",
+  "text": "Ti vi dùng để làm gì?"
+ },
+ {
+  "key": "ti vi dùng để xem",
+  "text": "Ti vi dùng để xem"
+ },
+ {
+  "key": "xem",
+  "text": "xem"
+ },
+ {
+  "key": "quả bóng dùng để làm gì",
+  "text": "Quả bóng dùng để làm gì?"
+ },
+ {
+  "key": "quả bóng dùng để đá",
+  "text": "Quả bóng dùng để đá"
+ },
+ {
+  "key": "đá",
+  "text": "đá"
+ },
+ {
+  "key": "muốn uống thì dùng cái gì",
+  "text": "Muốn uống thì dùng cái gì?"
+ },
+ {
+  "key": "muốn uống thì dùng cái ly",
+  "text": "Muốn uống thì dùng cái ly"
+ },
+ {
+  "key": "muốn cắt thì dùng cái gì",
+  "text": "Muốn cắt thì dùng cái gì?"
+ },
+ {
+  "key": "muốn cắt thì dùng cái kéo",
+  "text": "Muốn cắt thì dùng cái kéo"
+ },
+ {
+  "key": "muốn đánh răng thì dùng cái gì",
+  "text": "Muốn đánh răng thì dùng cái gì?"
+ },
+ {
+  "key": "muốn đánh răng thì dùng bàn chải",
+  "text": "Muốn đánh răng thì dùng bàn chải"
+ },
+ {
+  "key": "muốn rửa tay thì dùng cái gì",
+  "text": "Muốn rửa tay thì dùng cái gì?"
+ },
+ {
+  "key": "muốn rửa tay thì dùng xà phòng",
+  "text": "Muốn rửa tay thì dùng xà phòng"
+ },
+ {
+  "key": "muốn ngủ thì dùng cái gì",
+  "text": "Muốn ngủ thì dùng cái gì?"
+ },
+ {
+  "key": "muốn ngủ thì dùng cái giường",
+  "text": "Muốn ngủ thì dùng cái giường"
+ },
+ {
+  "key": "muốn đọc thì dùng cái gì",
+  "text": "Muốn đọc thì dùng cái gì?"
+ },
+ {
+  "key": "muốn đọc thì dùng quyển sách",
+  "text": "Muốn đọc thì dùng quyển sách"
+ },
+ {
+  "key": "muốn viết thì dùng cái gì",
+  "text": "Muốn viết thì dùng cái gì?"
+ },
+ {
+  "key": "muốn viết thì dùng bút chì",
+  "text": "Muốn viết thì dùng bút chì"
+ },
+ {
+  "key": "muốn ăn thì dùng cái gì",
+  "text": "Muốn ăn thì dùng cái gì?"
+ },
+ {
+  "key": "muốn ăn thì dùng cái muỗng",
+  "text": "Muốn ăn thì dùng cái muỗng"
+ },
+ {
+  "key": "muốn mang vào chân thì dùng cái gì",
+  "text": "Muốn mang vào chân thì dùng cái gì?"
+ },
+ {
+  "key": "muốn mang vào chân thì dùng đôi giày",
+  "text": "Muốn mang vào chân thì dùng đôi giày"
+ },
+ {
+  "key": "muốn xem thì dùng cái gì",
+  "text": "Muốn xem thì dùng cái gì?"
+ },
+ {
+  "key": "muốn xem thì dùng ti vi",
+  "text": "Muốn xem thì dùng ti vi"
+ },
+ {
+  "key": "muốn đá thì dùng cái gì",
+  "text": "Muốn đá thì dùng cái gì?"
+ },
+ {
+  "key": "muốn đá thì dùng quả bóng",
+  "text": "Muốn đá thì dùng quả bóng"
+ },
+ {
+  "key": "em bé ngủ",
+  "text": "em bé ngủ"
+ },
+ {
+  "key": "mẹ nấu ăn",
+  "text": "mẹ nấu ăn"
+ },
+ {
+  "key": "tôi hát",
+  "text": "tôi hát"
+ },
+ {
+  "key": "bạn",
+  "text": "bạn"
+ },
+ {
+  "key": "bạn nhảy",
+  "text": "bạn nhảy"
+ },
+ {
+  "key": "cô giáo viết",
+  "text": "cô giáo viết"
+ },
+ {
+  "key": "ăn cơm",
+  "text": "ăn cơm"
+ },
+ {
+  "key": "uống sữa",
+  "text": "uống sữa"
+ },
+ {
+  "key": "tôi ăn chuối",
+  "text": "tôi ăn chuối"
+ },
+ {
+  "key": "em bé uống sữa",
+  "text": "em bé uống sữa"
+ },
+ {
+  "key": "truyện",
+  "text": "truyện"
+ },
+ {
+  "key": "mẹ đọc truyện",
+  "text": "mẹ đọc truyện"
+ },
+ {
+  "key": "xe",
+  "text": "xe"
+ },
+ {
+  "key": "tôi chơi xe",
+  "text": "tôi chơi xe"
+ },
+ {
+  "key": "cô giáo ăn bánh mì",
+  "text": "cô giáo ăn bánh mì"
+ },
+ {
+  "key": "bóng",
+  "text": "bóng"
+ },
+ {
+  "key": "bạn chơi bóng",
+  "text": "bạn chơi bóng"
+ },
+ {
+  "key": "ba uống nước",
+  "text": "ba uống nước"
+ },
+ {
+  "key": "tôi ăn cơm ở nhà",
+  "text": "tôi ăn cơm ở nhà"
+ },
+ {
+  "key": "ở công viên",
+  "text": "ở công viên"
+ },
+ {
+  "key": "bạn chơi bóng ở công viên",
+  "text": "bạn chơi bóng ở công viên"
+ },
+ {
+  "key": "cho em bé",
+  "text": "cho em bé"
+ },
+ {
+  "key": "mẹ đọc truyện cho em bé",
+  "text": "mẹ đọc truyện cho em bé"
+ },
+ {
+  "key": "ở trường",
+  "text": "ở trường"
+ },
+ {
+  "key": "tôi uống sữa ở trường",
+  "text": "tôi uống sữa ở trường"
+ },
+ {
+  "key": "ba ăn bánh mì ở nhà",
+  "text": "ba ăn bánh mì ở nhà"
+ },
+ {
+  "key": "với chị",
+  "text": "với chị"
+ },
+ {
+  "key": "em bé chơi gấu bông với chị",
+  "text": "em bé chơi gấu bông với chị"
+ },
+ {
+  "key": "muốn hay không muốn",
+  "text": "Muốn hay không muốn?"
+ },
+ {
+  "key": "muốn cái gì",
+  "text": "Muốn cái gì?"
+ },
+ {
+  "key": "bong bóng",
+  "text": "bong bóng"
+ },
+ {
+  "key": "ai muốn",
+  "text": "Ai muốn?"
+ },
+ {
+  "key": "muốn mấy cái",
+  "text": "Muốn mấy cái?"
+ },
+ {
+  "key": "không muốn",
+  "text": "không muốn"
+ },
+ {
+  "key": "ăn cái gì",
+  "text": "Ăn cái gì?"
+ },
+ {
+  "key": "ai ăn",
+  "text": "Ai ăn?"
+ },
+ {
+  "key": "ăn ở đâu",
+  "text": "Ăn ở đâu?"
+ },
+ {
+  "key": "ăn với ai",
+  "text": "Ăn với ai?"
+ },
+ {
+  "key": "với mẹ",
+  "text": "với mẹ"
+ },
+ {
+  "key": "với ba",
+  "text": "với ba"
+ },
+ {
+  "key": "với bạn",
+  "text": "với bạn"
+ },
+ {
+  "key": "với cô",
+  "text": "với cô"
+ },
+ {
+  "key": "uống gì",
+  "text": "Uống gì?"
+ },
+ {
+  "key": "ai uống",
+  "text": "Ai uống?"
+ },
+ {
+  "key": "nóng hay lạnh",
+  "text": "Nóng hay lạnh?"
+ },
+ {
+  "key": "uống ở đâu",
+  "text": "Uống ở đâu?"
+ },
+ {
+  "key": "ai ngủ",
+  "text": "Ai ngủ?"
+ },
+ {
+  "key": "ngủ ở đâu",
+  "text": "Ngủ ở đâu?"
+ },
+ {
+  "key": "trên giường",
+  "text": "trên giường"
+ },
+ {
+  "key": "ngủ khi nào",
+  "text": "Ngủ khi nào?"
+ },
+ {
+  "key": "ngủ với ai",
+  "text": "Ngủ với ai?"
+ },
+ {
+  "key": "với gấu bông",
+  "text": "với gấu bông"
+ },
+ {
+  "key": "với em bé",
+  "text": "với em bé"
+ },
+ {
+  "key": "chơi gì",
+  "text": "Chơi gì?"
+ },
+ {
+  "key": "ai chơi",
+  "text": "Ai chơi?"
+ },
+ {
+  "key": "chơi với ai",
+  "text": "Chơi với ai?"
+ },
+ {
+  "key": "với anh",
+  "text": "với anh"
+ },
+ {
+  "key": "chơi ở đâu",
+  "text": "Chơi ở đâu?"
+ },
+ {
+  "key": "nhìn",
+  "text": "nhìn"
+ },
+ {
+  "key": "nhìn cái gì",
+  "text": "Nhìn cái gì?"
+ },
+ {
+  "key": "ai nhìn",
+  "text": "Ai nhìn?"
+ },
+ {
+  "key": "nhìn bằng gì",
+  "text": "Nhìn bằng gì?"
+ },
+ {
+  "key": "bằng mắt",
+  "text": "bằng mắt"
+ },
+ {
+  "key": "bằng tai",
+  "text": "bằng tai"
+ },
+ {
+  "key": "bằng mũi",
+  "text": "bằng mũi"
+ },
+ {
+  "key": "nhìn ở đâu",
+  "text": "Nhìn ở đâu?"
+ },
+ {
+  "key": "nghe",
+  "text": "nghe"
+ },
+ {
+  "key": "nghe gì",
+  "text": "Nghe gì?"
+ },
+ {
+  "key": "tiếng chó sủa",
+  "text": "tiếng chó sủa"
+ },
+ {
+  "key": "tiếng gà gáy",
+  "text": "tiếng gà gáy"
+ },
+ {
+  "key": "tiếng chuông",
+  "text": "tiếng chuông"
+ },
+ {
+  "key": "tiếng còi",
+  "text": "tiếng còi"
+ },
+ {
+  "key": "bài hát",
+  "text": "bài hát"
+ },
+ {
+  "key": "tiếng máy bay",
+  "text": "tiếng máy bay"
+ },
+ {
+  "key": "ai nghe",
+  "text": "Ai nghe?"
+ },
+ {
+  "key": "nghe bằng gì",
+  "text": "Nghe bằng gì?"
+ },
+ {
+  "key": "nghe ở đâu",
+  "text": "Nghe ở đâu?"
+ },
+ {
+  "key": "ngửi cái gì",
+  "text": "Ngửi cái gì?"
+ },
+ {
+  "key": "ai ngửi",
+  "text": "Ai ngửi?"
+ },
+ {
+  "key": "thơm hay hôi",
+  "text": "Thơm hay hôi?"
+ },
+ {
+  "key": "ngửi bằng gì",
+  "text": "Ngửi bằng gì?"
+ },
+ {
+  "key": "đọc gì",
+  "text": "Đọc gì?"
+ },
+ {
+  "key": "sách",
+  "text": "sách"
+ },
+ {
+  "key": "báo",
+  "text": "báo"
+ },
+ {
+  "key": "chữ",
+  "text": "chữ"
+ },
+ {
+  "key": "ai đọc",
+  "text": "Ai đọc?"
+ },
+ {
+  "key": "đọc ở đâu",
+  "text": "Đọc ở đâu?"
+ },
+ {
+  "key": "đọc cho ai nghe",
+  "text": "Đọc cho ai nghe?"
+ },
+ {
+  "key": "cho bạn",
+  "text": "cho bạn"
+ },
+ {
+  "key": "cho ba",
+  "text": "cho ba"
+ }
+]

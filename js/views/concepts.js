@@ -5,7 +5,7 @@ import { getTool, setTool, cardById } from '../store.js';
 import { speakText, stop } from '../speech.js';
 import { tipBox, playBar, stepTitle } from './common.js';
 
-const OBJECTS = [
+export const OBJECTS = [
   { id: 'qua-bong', n: 'quả bóng' }, { id: 'thu-bong', n: 'con gấu bông' },
   { id: 'xe-do-choi', n: 'chiếc xe' }, { id: 'chuoi', n: 'quả chuối' },
 ];
@@ -94,19 +94,19 @@ function single(c, side, v) {
   return svg('0 0 600 240', frame(at(side) * 300 + 8, 284), item(0), item(1));
 }
 
-function say(c, side, v) {
+export function say(c, side, v) {
   if (c.kind === 'pos') return `${cap(v.o.n)} ${c.words[side]} ${v.ref[1]}`;
   if (c.kind === 'size') return `${cap(v.o.n)} này ${c.words[side]}`;
   if (c.kind === 'qty') return `Đĩa này có ${c.words[side]} táo`;
   return `Bạn này đang ${c.words[side]}`;
 }
-function whereQ(c, v) {
+export function whereQ(c, v) {
   if (c.kind === 'pos') return `${cap(v.o.n)} ở đâu?`;
   if (c.kind === 'size') return `${cap(v.o.n)} này to hay nhỏ?`;
   if (c.kind === 'qty') return 'Đĩa này có nhiều hay ít táo?';
   return 'Bạn này đang thấy thế nào?';
 }
-function chooseQ(c, side, v) {
+export function chooseQ(c, side, v) {
   if (c.kind === 'pos') return `Chạm vào hình ${v.o.n} ${c.words[side]} ${v.ref[1]}`;
   if (c.kind === 'size') return `Chạm vào ${v.o.n} ${c.words[side]}`;
   if (c.kind === 'qty') return `Chạm vào đĩa có ${c.words[side]} táo`;

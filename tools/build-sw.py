@@ -24,6 +24,8 @@ def all_files():
     files += rel((ROOT / 'img' / 'cards').glob('*.webp'))
     files += rel((ROOT / 'js').glob('*.js'))
     files += rel((ROOT / 'js' / 'views').glob('*.js'))
+    files += rel((ROOT / 'audio' / 'vi').glob('*.json'))
+    files += rel((ROOT / 'audio' / 'vi').glob('*.mp3'))
     return files
 
 

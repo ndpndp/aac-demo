@@ -4,6 +4,7 @@ import { getSettings, setSettings } from '../store.js';
 import { speakText, viVoices, onVoicesReady } from '../speech.js';
 import { installSteps } from '../install.js';
 import { isOn } from '../features.js';
+import { hasVoicePack } from '../voice.js';
 
 export function welcomeView(root) {
   const s = getSettings();
@@ -27,7 +28,9 @@ export function welcomeView(root) {
     ],
     () => {
       const voiceNote = h('div');
-      const drawNote = () => voiceNote.replaceChildren(viVoices().length
+      const drawNote = () => voiceNote.replaceChildren(hasVoicePack()
+        ? h('p.muted', 'App có sẵn giọng đọc, nghe giống nhau trên mọi máy, kể cả khi không có mạng.')
+        : viVoices().length
         ? h('p.muted', 'Máy có giọng đọc tiếng Việt. Có thể chỉnh tốc độ ở mục Cài đặt.')
         : h('p.warn', 'Máy này chưa có giọng đọc tiếng Việt. '
           + (isOn('library') ? 'Có thể ghi âm giọng người lớn cho từng thẻ ở mục “Thư viện thẻ”, hoặc cài' : 'Hãy cài')

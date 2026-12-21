@@ -52,5 +52,6 @@ export function homeView(root) {
     h('p.foot', 'Dựa theo sổ tay “AAC cho lớp học” (nhóm PAAC, 2014). Dữ liệu chỉ lưu trên máy này.'),
     h('p.foot.credit', 'Hình: Sergio Palao, ', h('a', { href: 'https://arasaac.org', target: '_blank', rel: 'noopener' }, 'ARASAAC'),
       ' (Chính phủ Aragón), giấy phép ', h('a', { href: 'https://creativecommons.org/licenses/by-nc-sa/4.0/deed.vi', target: '_blank', rel: 'noopener' }, 'CC BY-NC-SA'), '.'),
+    h('p.foot.credit', 'Giọng đọc: ', h('a', { href: 'https://github.com/pnnbao97/VieNeu-TTS', target: '_blank', rel: 'noopener' }, 'VieNeu-TTS'), ' (Apache 2.0).'),
   ].filter(Boolean));
 }

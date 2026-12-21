@@ -3,6 +3,7 @@ import { applySettingsToDom, loadLocalData, getSettings } from './store.js';
 import { askPersistentStorage } from './install.js';
 import { isOn } from './features.js';
 import { needsUnlock, lockView } from './lock.js';
+import { loadVoicePack } from './voice.js';
 import { welcomeView } from './views/welcome.js';
 import { guideView } from './views/guide.js';
 import { stop } from './speech.js';
@@ -105,7 +106,7 @@ window.addEventListener('orientationchange', () => setTimeout(setVh, 300));
 
 window.addEventListener('hashchange', render);
 applySettingsToDom();
-loadLocalData().then(render);
+Promise.all([loadLocalData(), loadVoicePack()]).then(render);
 askPersistentStorage();
 
 // Khi chạy thử trên máy (localhost) thì không bật chế độ offline, trừ khi thêm ?sw vào địa chỉ
