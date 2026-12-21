@@ -2484,20 +2484,24 @@
   "text": "bị đau"
  },
  {
-  "key": "tại sao bạn rửa tay",
-  "text": "Tại sao bạn rửa tay?"
+  "key": "tại sao bạn thay áo",
+  "text": "Tại sao bạn thay áo?"
  },
  {
-  "key": "bạn rửa tay vì tay bạn bẩn",
-  "text": "Bạn rửa tay vì tay bạn bẩn"
+  "key": "bạn thay áo vì áo bạn bẩn",
+  "text": "Bạn thay áo vì áo bạn bẩn"
  },
  {
-  "key": "vì tay bạn bẩn",
-  "text": "Vì tay bạn bẩn"
+  "key": "vì áo bạn bẩn",
+  "text": "Vì áo bạn bẩn"
  },
  {
-  "key": "tay bẩn",
-  "text": "tay bẩn"
+  "key": "thay áo",
+  "text": "thay áo"
+ },
+ {
+  "key": "áo bẩn",
+  "text": "áo bẩn"
  },
  {
   "key": "quả chuối",
@@ -2628,64 +2632,36 @@
   "text": "Cái nón dùng để đội lên đầu."
  },
  {
-  "key": "hộp sữa",
-  "text": "hộp sữa"
+  "key": "cái áo màu gì",
+  "text": "Cái áo màu gì?"
  },
  {
-  "key": "hộp sữa màu gì",
-  "text": "Hộp sữa màu gì?"
+  "key": "cái áo to hay nhỏ",
+  "text": "Cái áo to hay nhỏ?"
  },
  {
-  "key": "hộp sữa to hay nhỏ",
-  "text": "Hộp sữa to hay nhỏ?"
+  "key": "cái áo dùng để làm gì",
+  "text": "Cái áo dùng để làm gì?"
  },
  {
-  "key": "hộp sữa dùng để làm gì",
-  "text": "Hộp sữa dùng để làm gì?"
+  "key": "mặc",
+  "text": "mặc"
  },
  {
-  "key": "đây là hộp sữa",
-  "text": "Đây là hộp sữa."
+  "key": "đây là cái áo",
+  "text": "Đây là cái áo."
  },
  {
-  "key": "hộp sữa màu trắng",
-  "text": "Hộp sữa màu trắng."
+  "key": "cái áo màu xanh lá",
+  "text": "Cái áo màu xanh lá."
  },
  {
-  "key": "hộp sữa nhỏ",
-  "text": "Hộp sữa nhỏ."
+  "key": "cái áo nhỏ",
+  "text": "Cái áo nhỏ."
  },
  {
-  "key": "hộp sữa dùng để uống",
-  "text": "Hộp sữa dùng để uống."
- },
- {
-  "key": "cái giường màu gì",
-  "text": "Cái giường màu gì?"
- },
- {
-  "key": "cái giường to hay nhỏ",
-  "text": "Cái giường to hay nhỏ?"
- },
- {
-  "key": "cái giường dùng để làm gì",
-  "text": "Cái giường dùng để làm gì?"
- },
- {
-  "key": "đây là cái giường",
-  "text": "Đây là cái giường."
- },
- {
-  "key": "cái giường màu xanh lá",
-  "text": "Cái giường màu xanh lá."
- },
- {
-  "key": "cái giường to",
-  "text": "Cái giường to."
- },
- {
-  "key": "cái giường dùng để ngủ",
-  "text": "Cái giường dùng để ngủ."
+  "key": "cái áo dùng để mặc",
+  "text": "Cái áo dùng để mặc."
  },
  {
   "key": "cái ti vi",
@@ -2764,16 +2740,12 @@
   "text": "Đúng hay không đúng?"
  },
  {
-  "key": "không đúng rồi",
-  "text": "Không đúng rồi!"
+  "key": "câu này chưa đúng",
+  "text": "Câu này chưa đúng."
  },
  {
-  "key": "không đúng đâu",
-  "text": "Không đúng đâu."
- },
- {
-  "key": "câu này đúng mà",
-  "text": "Câu này đúng mà."
+  "key": "câu này đúng",
+  "text": "Câu này đúng."
  },
  {
   "key": "đúng",
@@ -2948,16 +2920,20 @@
   "text": "trong thùng rác"
  },
  {
+  "key": "trong cái ly",
+  "text": "trong cái ly"
+ },
+ {
   "key": "bạn mang giày ở chân",
   "text": "Bạn mang giày ở chân"
  },
  {
-  "key": "bạn mang giày trên đầu",
-  "text": "Bạn mang giày trên đầu"
+  "key": "bạn mang giày ở đầu",
+  "text": "Bạn mang giày ở đầu"
  },
  {
-  "key": "bạn mang giày trên đầu là không đúng",
-  "text": "Bạn mang giày trên đầu là không đúng."
+  "key": "bạn mang giày ở đầu là không đúng",
+  "text": "Bạn mang giày ở đầu là không đúng."
  },
  {
   "key": "bạn mang giày ở đâu",
@@ -2968,8 +2944,8 @@
   "text": "ở chân"
  },
  {
-  "key": "trên đầu",
-  "text": "trên đầu"
+  "key": "ở đầu",
+  "text": "ở đầu"
  },
  {
   "key": "ở tai",
@@ -2980,16 +2956,28 @@
   "text": "Bạn đội nón trên đầu"
  },
  {
-  "key": "bạn đội nón ở chân",
-  "text": "Bạn đội nón ở chân"
+  "key": "bạn đội nón trên chân",
+  "text": "Bạn đội nón trên chân"
  },
  {
-  "key": "bạn đội nón ở chân là không đúng",
-  "text": "Bạn đội nón ở chân là không đúng."
+  "key": "bạn đội nón trên chân là không đúng",
+  "text": "Bạn đội nón trên chân là không đúng."
  },
  {
   "key": "bạn đội nón ở đâu",
   "text": "Bạn đội nón ở đâu?"
+ },
+ {
+  "key": "trên đầu",
+  "text": "trên đầu"
+ },
+ {
+  "key": "trên chân",
+  "text": "trên chân"
+ },
+ {
+  "key": "trên tai",
+  "text": "trên tai"
  },
  {
   "key": "quả chuối màu xanh dương",
@@ -3034,6 +3022,14 @@
  {
   "key": "xà phòng dùng để rửa tay",
   "text": "Xà phòng dùng để rửa tay"
+ },
+ {
+  "key": "cái giường dùng để làm gì",
+  "text": "Cái giường dùng để làm gì?"
+ },
+ {
+  "key": "cái giường dùng để ngủ",
+  "text": "Cái giường dùng để ngủ"
  },
  {
   "key": "quyển sách dùng để làm gì",

@@ -752,3 +752,8 @@ textarea.input { resize: vertical; line-height: 1.45; font-size: 1.05rem; }
   .ls-scene[data-n="2"] .card { --card: min(34vw, 20vh); width: min(38vw, 23vh); }
   .ls-scene[data-n="3"] .card { --card: min(24vw, 18vh); width: min(27vw, 20vh); }
 }
+.ls-scene .card .label { font-size: max(.85rem, calc(var(--card) * .17)); }
+@media (orientation: portrait) {
+  .ls-scene[data-n="4"] { display: grid; grid-template-columns: repeat(2, auto); gap: 1.2vh 3vw; }
+  .ls-scene[data-n="4"] .card { --card: min(32vw, 13vh); width: min(36vw, 15vh); }
+}

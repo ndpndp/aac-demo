@@ -223,18 +223,26 @@ const WHY = [
   { lam: ['nuoc-uong', 'uống nước'], vi: ['khat', 'khát'], because: 'bạn khát' },
   { lam: 'di-ngu', vi: 'buon-ngu', because: 'bạn buồn ngủ' },
   { lam: ['kham-benh', 'đi khám bệnh'], vi: ['dau', 'bị đau'], because: 'bạn bị đau' },
-  { lam: 'rua-tay', vi: ['bi-ban', 'tay bẩn'], because: 'tay bạn bẩn' },
+  { lam: ['mac-ao', 'thay áo'], vi: ['bi-ban', 'áo bẩn'], because: 'áo bạn bẩn' },
 ];
 
+// Các thẻ dễ nhầm với nhau (hình giống nhau hoặc cùng đúng): không bao giờ đưa ra cùng lúc làm lựa chọn
+export const CONFUSE = {
+  'truong-hoc': ['cong-vien'], 'cong-vien': ['truong-hoc'],   // cả hai hình đều có cầu tuột
+  'o-nha': ['cai-giuong'], 'cai-giuong': ['o-nha'],           // hình "ở nhà" có cái giường
+  'buon-ngu': ['dau'], dau: ['buon-ngu'],                     // đi ngủ / đi khám bệnh: cả hai lý do đều có thể đúng
+};
+
 // ---------- Bài 5: mô tả đồ vật ----------
-// name: tên đầy đủ khi nói; mau: thẻ màu; co: to / nhỏ; dung: thẻ việc làm (dùng để …)
+// name: tên đầy đủ khi nói; mau: thẻ màu (hình chỉ có một màu chính); dung: thẻ việc làm (dùng để …)
+// co: mốc chung "nhỏ = bé cầm được bằng một tay, to = phải cần hai tay hoặc nhờ người lớn"
+// avoid: thẻ không được đưa ra làm phương án nhiễu vì cũng có thể đúng (bút chì cũng "chơi" được)
 const DESCRIBE = [
   { id: 'chuoi', name: 'quả chuối', mau: 'vang', co: 'nho', dung: 'an' },
-  { id: 'but-chi', name: 'cây bút chì', mau: 'vang', co: 'nho', dung: 'viet' },
+  { id: 'but-chi', name: 'cây bút chì', mau: 'vang', co: 'nho', dung: 'viet', avoid: ['choi-tu'] },
   { id: 'xe-do-choi', name: 'xe đồ chơi', mau: 'do', co: 'nho', dung: ['choi-tu', 'chơi'] },
   { id: 'cai-non', name: 'cái nón', mau: 'do', co: 'nho', dung: ['cai-dau', 'đội lên đầu'] },
-  { id: 'sua', name: 'hộp sữa', mau: 'trang', co: 'nho', dung: 'uong' },
-  { id: 'cai-giuong', name: 'cái giường', mau: 'xanh-la', co: 'to', dung: ['di-ngu', 'ngủ'] },
+  { id: 'cai-ao', name: 'cái áo', mau: 'xanh-la', co: 'nho', dung: ['mac-ao', 'mặc'] },
   { id: 'ti-vi', name: 'cái ti vi', mau: 'den', co: 'to', dung: ['xem-tv', 'xem'] },
   { id: 'ghe-sofa', name: 'cái ghế sofa', mau: 'cam', co: 'to', dung: ['ngoi-yen', 'ngồi'] },
 ];
@@ -252,9 +260,10 @@ const ODD = [
   { a: 'uong', bad: ['cai-keo', 'bằng cái kéo'], good: ['cai-ly', 'bằng cái ly'], say: (x) => `Bạn uống nước ${x}`, q: 'Bạn uống nước bằng gì?', opts: [['but-chi', 'bằng bút chì']] },
   { a: 'an', bad: ['but-chi', 'bằng bút chì'], good: ['cai-muong', 'bằng cái muỗng'], say: (x) => `Bạn ăn cơm ${x}`, q: 'Bạn ăn cơm bằng gì?', opts: [['cai-keo', 'bằng cái kéo']] },
   { a: 'cat-giay', bad: ['cai-muong', 'bằng cái muỗng'], good: ['cai-keo', 'bằng cái kéo'], say: (x) => `Bạn cắt giấy ${x}`, q: 'Bạn cắt giấy bằng gì?', opts: [['cai-ly', 'bằng cái ly']] },
-  { a: 'di-ngu', bad: ['thung-rac', 'trong thùng rác'], good: ['cai-giuong', 'trên giường'], say: (x) => `Bạn ngủ ${x}`, q: 'Bạn ngủ ở đâu?', opts: [['con-duong', 'trên đường']] },
-  { a: 'doi-giay', bad: ['cai-dau', 'trên đầu'], good: ['cai-chan', 'ở chân'], say: (x) => `Bạn mang giày ${x}`, q: 'Bạn mang giày ở đâu?', opts: [['tai', 'ở tai']] },
-  { a: 'cai-non', bad: ['cai-chan', 'ở chân'], good: ['cai-dau', 'trên đầu'], say: (x) => `Bạn đội nón ${x}`, q: 'Bạn đội nón ở đâu?', opts: [['tai', 'ở tai']] },
+  { a: 'di-ngu', bad: ['thung-rac', 'trong thùng rác'], good: ['cai-giuong', 'trên giường'], say: (x) => `Bạn ngủ ${x}`, q: 'Bạn ngủ ở đâu?', opts: [['cai-ly', 'trong cái ly']] },
+  // Ba lựa chọn cùng mở đầu bằng một chữ ("ở …", "trên …") để câu hỏi không mớm đáp án
+  { a: 'doi-giay', bad: ['cai-dau', 'ở đầu'], good: ['cai-chan', 'ở chân'], say: (x) => `Bạn mang giày ${x}`, q: 'Bạn mang giày ở đâu?', opts: [['tai', 'ở tai']] },
+  { a: 'cai-non', bad: ['cai-chan', 'trên chân'], good: ['cai-dau', 'trên đầu'], say: (x) => `Bạn đội nón ${x}`, q: 'Bạn đội nón ở đâu?', opts: [['tai', 'trên tai']] },
   { a: 'chuoi', bad: ['xanh-duong', 'màu xanh dương'], good: ['vang', 'màu vàng'], say: (x) => `Quả chuối ${x}`, q: 'Quả chuối màu gì?', opts: [['tim', 'màu tím']] },
 ];
 
@@ -333,6 +342,7 @@ export const LESSONS = [
     tips: [
       'Mỗi ô của bảng có một câu hỏi: Là gì? Màu gì? To hay nhỏ? Dùng để làm gì? Bé chọn thẻ cho từng ô.',
       'Điền xong, app đọc cả đoạn mô tả. Cô cùng bé nói lại từng câu.',
+      'To hay nhỏ: dùng một mốc chung. Nhỏ là bé cầm được bằng một tay. To là phải cần hai tay hoặc nhờ người lớn. Cho bé thử cầm đồ thật để cảm nhận.',
       'Tập với đồ thật: cầm quả chuối, hỏi bé “Màu gì? To hay nhỏ? Dùng để làm gì?”.',
     ] },
   { n: 6, level: 3, kind: 'odd', icon: 'ngac-nhien', title: 'Phát hiện điều không đúng trong tranh và nói cho đúng',
@@ -400,7 +410,7 @@ export function stepsOf(L, mode) {
       { n: 1, name: 'Xem và nghe', desc: 'Xem đồ vật và bảng mô tả đã điền sẵn, nghe cô đọc.', show: true },
       { n: 2, name: 'Là gì? Dùng để làm gì?', desc: 'Bé điền 2 ô của bảng.', rows: ['la', 'dung'] },
       { n: 3, name: 'Thêm: Màu gì?', desc: 'Bé điền 3 ô của bảng.', rows: ['la', 'mau', 'dung'] },
-      { n: 4, name: 'Đủ 4 ô', desc: 'Là gì? Màu gì? To hay nhỏ? Dùng để làm gì?', rows: ['la', 'mau', 'co', 'dung'] },
+      { n: 4, name: 'Đủ 4 ô', desc: 'Thêm: To hay nhỏ? (nhỏ: bé cầm được bằng một tay; to: phải cần hai tay hoặc nhờ người lớn)', rows: ['la', 'mau', 'co', 'dung'] },
     ];
   }
   if (L.kind === 'odd') {
@@ -506,7 +516,7 @@ export function extraPhrases(L) {
     COLORS_5.forEach((c) => out.push(COLOR_SAY[c]));
   }
   if (L.kind === 'odd') {
-    out.push('Đúng hay không đúng?', 'Không đúng rồi!', 'Không đúng đâu.', 'Câu này đúng mà.', 'Đúng', 'Không đúng');
+    out.push('Đúng hay không đúng?', 'Câu này chưa đúng.', 'Câu này đúng.', 'Đúng', 'Không đúng');
     for (const it of L.items) {
       out.push(oddGood(it), oddBad(it), ...oddWhyBad(it).split(/(?<=\.) /), it.q, wd(it.good), wd(it.bad), ...it.opts.map(wd));
     }

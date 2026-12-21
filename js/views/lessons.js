@@ -9,7 +9,7 @@ import { celebrate } from '../confetti.js';
 import { tipBox, playBar, stepTitle, toggle, shuffle } from './common.js';
 import { LESSONS, LEVELS, SLOT_TYPES, lessonByN, stepsOf, slotsAt, tok,
   sceneText, sceneQ, whyQ, whyText, describeRow, describeQ, describeText, COLORS_5,
-  oddGood, oddBad, oddWhyBad } from '../lessons-data.js';
+  oddGood, oddBad, oddWhyBad, CONFUSE } from '../lessons-data.js';
 
 const ROUNDS = 6;      // số câu hỏi mỗi buổi (chọn hình, phân loại)
 const SENTENCES = 5;   // số câu mỗi buổi (ghép câu)
@@ -534,10 +534,16 @@ function sceneEl(cards, opts = {}) {
   return h('div.ls-scene', { 'data-n': cards.length }, cards.map((t, i) => tCard(t, { tag: 'div.card', class: opts.wrong === i ? 'ls-wrong' : '' })));
 }
 // Lấy các thẻ gây nhiễu khác nhau, không trùng thẻ đúng
-function distinctOthers(right, list, n) {
+// avoid: các thẻ cũng có thể đúng, không đưa ra làm phương án nhiễu (cùng với CONFUSE: các thẻ dễ nhầm)
+function distinctOthers(right, list, n, avoid = []) {
+  const skip = new Set([right.id, ...avoid, ...(CONFUSE[right.id] || [])]);
   const out = [];
-  for (const t of shuffle(list)) if (t.id !== right.id && !out.some((o) => o.id === t.id)) out.push(t);
-  return out.slice(0, n);
+  for (const t of shuffle(list)) {
+    if (out.length >= n || skip.has(t.id) || out.some((o) => o.id === t.id)) continue;
+    out.push(t);
+    (CONFUSE[t.id] || []).forEach((x) => skip.add(x));   // hai thẻ nhiễu cũng không được dễ nhầm với nhau
+  }
+  return out;
 }
 const optEls = (right, others) => shuffle([{ t: right, ok: true }, ...others.map((t) => ({ t, ok: false }))])
   .map((o) => ({ ok: o.ok, t: o.t, el: tCard(o.t, { class: 'cg-answer ls-opt' }) }));
@@ -554,7 +560,7 @@ function playScene(ctx) {
 
   let round = 0, self = 0;
   if (step.why) {
-    const order = [...shuffle(L.why), ...shuffle(L.why)].slice(0, ROUNDS);
+    const order = shuffle(L.why);   // mỗi tình huống một lần, không lặp
     const ask = () => {
       if (round >= order.length) return finish(ctx, order.length, self);
       const w = order[round];
@@ -621,7 +627,7 @@ function playDescribe(ctx) {
     if (t === 'co') return { right, list: shuffle([tok('to'), tok('nho')]) };
     const pool = t === 'mau' ? COLORS_5.map((c) => describeRow({ ...o, mau: c }, 'mau'))
       : L.objects.map((x) => describeRow(x, t));
-    return { right, list: shuffle([right, ...distinctOthers(right, pool, 2)]) };
+    return { right, list: shuffle([right, ...distinctOthers(right, pool, 2, o.avoid)]) };
   };
 
   function one() {
@@ -702,7 +708,7 @@ function playOddOne(ctx) {
     const no = h('button.btn.ls-judge.no', { type: 'button' }, h('span.ls-judge-ico', { 'aria-hidden': 'true' }, '👎'), 'Không đúng');
     bindChoices([{ ok: !isBad, el: yes }, { ok: isBad, el: no }],
       isBad ? oddWhyBad(it) : oddGood(it), next,
-      isBad ? `Không đúng đâu. ${oddGood(it)}` : `Câu này đúng mà. ${oddGood(it)}`);
+      `Đây nè. ${isBad ? 'Câu này chưa đúng.' : 'Câu này đúng.'} ${oddGood(it)}`);
     const say = () => speakText(`${text}. Đúng hay không đúng?`);
     wrap.replaceChildren(head(`Câu ${round + 1}/${order.length}`),
       pair(it, isBad ? it.bad : it.good),
@@ -720,7 +726,7 @@ function playOddOne(ctx) {
       stage.replaceWith(pair(it, it.good));
       setTimeout(() => next(first), 900);
     });
-    const say = () => speakText(`${oddBad(it)}. Không đúng rồi! ${it.q}`);
+    const say = () => speakText(`${oddBad(it)}. Câu này chưa đúng. ${it.q}`);
     wrap.replaceChildren(head(`Câu ${round + 1}/${order.length}`),
       stage,
       h('p.cg-q', { onclick: say }, oddBad(it), ' ✗ 🔊'),
