@@ -14,9 +14,7 @@ export function talkSetup(root, mode) {
   const isSentence = mode === 'sentence';
 
   root.append(...[
-    h('p.lead', isSentence
-      ? 'Cháu chạm thẻ để ghép thành câu, rồi chạm “Đọc” để app đọc to cả câu.'
-      : 'Bảng gồm những từ dùng được trong nhiều tình huống. Cháu (hoặc cô) chạm vào từ để nói.'),
+    isSentence && h('p.lead', 'Cháu chạm thẻ để ghép thành câu, rồi chạm “Đọc” để app đọc to cả câu.'),
     isSentence && h('div.options',
       stepTitle(1, 'Chọn thẻ mở đầu câu', 'Chạm để bật / tắt từng thẻ.'),
       h('div.grid.mini-grid', STARTERS.map((id) => cardEl(id, {

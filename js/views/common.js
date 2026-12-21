@@ -49,7 +49,7 @@ export function stepTitle(n, text, hint) {
 
 export function tipBox(title, lines) {
   return h('details.tips', { open: true },
-    h('summary', '💡 ', title === 'Mẹo từ sổ tay' ? 'Cách dùng (theo sổ tay)' : title),
+    h('summary', '💡 ', title === 'Mẹo từ sổ tay' ? 'Cách dùng' : title.replace(' (theo sổ tay)', '')),
     h('ul', lines.map((l) => h('li', l))));
 }
 

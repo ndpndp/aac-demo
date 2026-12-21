@@ -121,7 +121,6 @@ export function conceptSetup(root) {
   const save = () => setTool('concept', st);
   function draw() {
     root.replaceChildren(
-      h('p.lead', 'Khái niệm là những từ chỉ vị trí, kích thước, số lượng, cảm xúc. Chọn một cặp khái niệm, rồi chọn bước học.'),
       stepTitle(1, 'Chọn khái niệm muốn dạy'),
       h('div.cg-pick', CONCEPTS.map((c) => h('button.cg-opt', {
         type: 'button', class: st.concept === c.id ? 'on' : '', onclick: () => { st.concept = c.id; save(); draw(); },
@@ -135,7 +134,6 @@ export function conceptSetup(root) {
         'Đi lần lượt 4 bước. Bé làm tốt bước này rồi mới sang bước sau.',
         'Ở nhà, cho bé làm theo bằng đồ thật: “Con để quả bóng lên trên ghế”.',
         'Dùng khái niệm trong lúc sinh hoạt hằng ngày: “Ồ, chai nước ở trên bàn”, rồi hỏi “Chai nước ở đâu?”.',
-        'Khi bé chọn sai, app không nói “sai rồi” mà chỉ cho bé hình đúng, rồi để bé chọn lại.',
       ]),
       stepTitle(3, 'Bấm nút xanh “Cho cháu dùng” ở cuối màn hình'),
       playBar('#/concepts/play'),

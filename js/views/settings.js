@@ -3,7 +3,7 @@ import { getSettings, setSettings, exportBackup, importBackup, loadLocalData, wi
 import { modal } from '../ui.js';
 import { viVoices, onVoicesReady, speakText } from '../speech.js';
 import { toggle } from './common.js';
-import { hasVoicePack, VOICE_NAME } from '../voice.js';
+import { hasVoicePack } from '../voice.js';
 import { isOn } from '../features.js';
 import { installSteps } from '../install.js';
 import { lockSteps } from './guide.js';
@@ -16,6 +16,9 @@ export function settingsView(root) {
     const vs = viVoices();
     // Đang dùng giọng có sẵn của app thì không cần cảnh báo máy thiếu giọng tiếng Việt
     const packOn = hasVoicePack() && getSettings().voicePack !== false;
+    // App có giọng đọc sẵn thì không cần cho chọn giọng của máy (chi tiết kỹ thuật, dễ làm phụ huynh lo)
+    if (packOn) { voiceBox.replaceChildren(); voiceBox.hidden = true; return; }
+    voiceBox.hidden = false;
     voiceBox.replaceChildren(
       h('span', packOn ? 'Giọng của máy (dùng cho câu app chưa có sẵn)' : 'Giọng đọc của máy'),
       vs.length || packOn
@@ -89,15 +92,13 @@ export function settingsView(root) {
       toggle('Hiện chữ dưới hình', s.showLabels, (v) => setSettings({ showLabels: v }), 'Nên bật để cháu làm quen chữ cùng hình.'),
       toggle('Chữ in hoa', s.upper, (v) => setSettings({ upper: v })),
       toggle('Giảm chuyển động', s.lowMotion, (v) => setSettings({ lowMotion: v }),
-        'Tắt rung, phóng to và hiệu ứng trượt. Nên bật cho bé dễ bị kích thích hoặc khó chịu với chuyển động.'),
+        'Nên bật cho bé khó chịu với chuyển động.'),
       toggle('Bắn pháo hoa khi bé làm xong bài', s.confetti !== false, (v) => setSettings({ confetti: v }),
-        'Pháo hoa giấy nhẹ, khoảng 2 giây, không có tiếng. Tự tắt khi bật “Giảm chuyển động”.'),
+        'Pháo hoa giấy nhẹ, không có tiếng.'),
     ),
     h('section.panel',
       h('h2', 'Giọng đọc'),
       toggle('Đọc to khi chạm thẻ', s.speak, (v) => setSettings({ speak: v })),
-      hasVoicePack() && toggle(`Dùng giọng đọc có sẵn (cô ${VOICE_NAME})`, s.voicePack !== false, (v) => { setSettings({ voicePack: v }); drawVoices(); },
-        'Giọng giống nhau trên mọi máy, đọc được cả khi máy không có giọng tiếng Việt và khi không có mạng. Tắt để dùng giọng của máy.'),
       isOn('library') && toggle('Ưu tiên giọng cô đã ghi âm', s.preferRecording, (v) => setSettings({ preferRecording: v })),
       voiceBox,
       h('label.field', h('span', 'Tốc độ đọc ', rateOut),
@@ -108,20 +109,11 @@ export function settingsView(root) {
     ),
     h('section.panel',
       h('h2', 'Sao lưu / chuyển sang máy khác'),
-      h('p.muted', 'Mọi dữ liệu (thẻ của cô, ảnh, giọng ghi âm, các bảng) chỉ nằm trên máy này. Xuất tệp sao lưu để chuyển sang máy khác hoặc phòng khi xoá dữ liệu trình duyệt.'),
+      h('p.muted', 'Lưu dữ liệu ra tệp để chuyển sang máy khác.'),
       h('div.row.wrap',
         h('button.btn.primary', { type: 'button', onclick: downloadBackup }, '⬇ Xuất sao lưu'),
         h('button.btn', { type: 'button', onclick: () => fileIn.click() }, '⬆ Nhập sao lưu'),
         fileIn),
-    ),
-    h('section.panel',
-      h('h2', 'Nguồn hình và giọng đọc'),
-      h('p', 'Các hình thẻ có sẵn là ký hiệu của ', h('b', 'ARASAAC'), ', tác giả Sergio Palao, thuộc sở hữu của Chính phủ Aragón (Tây Ban Nha). Hình được chia sẻ theo giấy phép ',
-        h('a', { href: 'https://creativecommons.org/licenses/by-nc-sa/4.0/deed.vi', target: '_blank', rel: 'noopener' }, 'Creative Commons BY-NC-SA'),
-        ': được dùng và in miễn phí, cần ghi nguồn, không dùng để bán.'),
-      h('p.muted', 'Xem thêm hình tại ', h('a', { href: 'https://arasaac.org', target: '_blank', rel: 'noopener' }, 'arasaac.org'), '. Thẻ cô tự chụp là của cô.'),
-      h('p', 'Giọng đọc có sẵn: tạo bằng ', h('a', { href: 'https://github.com/pnnbao97/VieNeu-TTS', target: '_blank', rel: 'noopener' }, 'VieNeu-TTS'),
-        ` (giọng ${VOICE_NAME}) của tác giả Phạm Nguyễn Ngọc Bảo, giấy phép Apache 2.0.`),
     ),
     h('section.panel',
       h('h2', 'Cài app, khoá máy cho bé'),
@@ -129,6 +121,11 @@ export function settingsView(root) {
       ...(isOn('guide')
         ? [h('a.btn', { href: '#/guide?khoa-may' }, '🧭 Mở hướng dẫn')]
         : [h('h3', 'Cài app vào máy'), installSteps(), h('h3', 'Khoá máy'), ...lockSteps()])),
+    // Ghi nguồn (giấy phép ARASAAC bắt buộc ghi nguồn)
+    h('p.foot.credit', 'Hình: Sergio Palao, ', h('a', { href: 'https://arasaac.org', target: '_blank', rel: 'noopener' }, 'ARASAAC'),
+      ', giấy phép ', h('a', { href: 'https://creativecommons.org/licenses/by-nc-sa/4.0/deed.vi', target: '_blank', rel: 'noopener' }, 'CC BY-NC-SA'),
+      '. Giọng đọc: ', h('a', { href: 'https://github.com/pnnbao97/VieNeu-TTS', target: '_blank', rel: 'noopener' }, 'VieNeu-TTS'), '.'),
+    h('p.foot.credit', 'Nội dung dựa theo sổ tay “AAC cho lớp học” (nhóm PAAC, 2014).'),
     h('section.panel.danger-zone',
       h('h2', 'Xoá dữ liệu'),
       h('p.muted', 'Xoá mọi thứ app đã lưu trên máy này (các bảng, thẻ tự tạo, ảnh, giọng ghi âm, cài đặt) để bắt đầu lại từ đầu. Nên dùng khi đưa máy cho người khác.'),

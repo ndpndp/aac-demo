@@ -65,15 +65,14 @@ function listView(root) {
       h('span.tile-text',
         h('span.ls-num', `Bài ${L.n}`),
         h('strong', L.title),
-        h('span', soon ? '🕒 Sắp có' : L.desc),
+        (soon || L.desc) && h('span', soon ? '🕒 Sắp có' : L.desc),
         last && h('span.ls-last', `Lần tập gần nhất: ${fmtDate(last.d)}`)),
       !soon && h('span.tile-go', { 'aria-hidden': 'true' }, '›'));
   };
   root.append(
-    h('p.lead', 'Các bài tập giúp bé hiểu từ, phân loại, ghép câu và suy nghĩ. Nên đi từ Cấp 1 lên Cấp 3. Trong mỗi bài, bé làm tốt bước này rồi mới sang bước sau.'),
+    h('p.lead', 'Nên đi từ Cấp 1 lên Cấp 3.'),
     ...LEVELS.flatMap((lv) => [
       h('h2.section', lv.name),
-      h('p.muted.ls-level-desc', lv.desc),
       h('div.tiles.ls-tiles', LESSONS.filter((L) => L.level === lv.n).map(tile)),
     ]),
   );
@@ -97,7 +96,6 @@ function setupView(root, L) {
     root.replaceChildren(...[
       h('a.btn.ls-back', { href: '#/lessons' }, '‹ Tất cả bài'),
       h('h2.ls-title', `Bài ${L.n}: ${L.title}`),
-      h('p.lead', L.desc),
       L.parts && [stepTitle(num(), 'Chọn phần học'),
         choiceList(L.parts, (p) => p.id === pk, (p) => { st.part[L.n] = p.id; })],
       L.slots && [stepTitle(num(), 'Chọn cách chơi'),
@@ -109,7 +107,7 @@ function setupView(root, L) {
         }, `${v} thẻ`)))],
       mode === 'xep' && toggle('Hình mờ gợi ý trong ô', st.ghost, (v) => { st.ghost = v; save(); },
         'Bật khi bé mới học: mỗi ô có hình mờ của thẻ cần đặt vào. Tắt khi bé đã quen.'),
-      stepTitle(num(), 'Chọn bước học', 'Bắt đầu từ Bước 1. Bé tự làm đúng khoảng 8/10, 3 buổi liền (có dấu ⭐ Đạt) thì sang bước sau.'),
+      stepTitle(num(), 'Chọn bước học', 'Bắt đầu từ Bước 1. Có dấu ⭐ Đạt thì sang bước sau.'),
       h('div.cg-steps', steps.map((p) => {
         const r = resultsOf(L.n, p.n, pk);
         return h('button.cg-step', { type: 'button', class: cur === p.n ? 'on' : '', onclick: () => { st.step[L.n] = p.n; save(); draw(); } },

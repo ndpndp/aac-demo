@@ -268,15 +268,13 @@ const ODD = [
 ];
 
 const SENTENCE_TIPS = [
-  'Mỗi loại từ có một màu ô cố định: người màu vàng, việc làm màu xanh lá, đồ vật màu cam, nơi chốn màu tím.',
-  'Khi bé chạm chưa đúng, app không nói “sai” mà chỉ cho bé thẻ đúng, rồi để bé chạm lại.',
   'Cô nói mẫu câu dài hơn câu bé nói một từ.',
   'Tập câu ngay trong tình huống thật (bữa ăn, giờ chơi) để bé dùng được câu ngoài đời.',
 ];
 
 export const LESSONS = [
   { n: 1, level: 1, kind: 'pick', icon: 'nhay', title: 'Học từ vựng cơ bản (động từ, tính từ)',
-    desc: 'Nghe từ, chạm vào hình đúng. Động từ là việc làm (ăn, nhảy…), tính từ học theo cặp trái nghĩa (to – nhỏ…).',
+    desc: 'Nghe từ, chạm vào hình đúng.',
     parts: [
       { id: 'dong-tu', name: 'Động từ (việc làm)', items: VERBS.map(([id, w]) => ({ a: [id, w], q: `Bạn nào đang ${w}?`, say: `Bạn đang ${w}` })) },
       { id: 'tinh-tu', name: 'Tính từ (cặp trái nghĩa)', items: ADJ },
@@ -371,8 +369,7 @@ export const LESSONS = [
   ...VERB_LESSONS.map((v) => ({
     n: v.n, level: 2, kind: 'sentence', icon: v.icon, key: v.key, slots: v.slots,
     title: `Phát triển câu với từ “${v.key}”`,
-    desc: `Bé chọn từng thẻ để nói câu với từ “${v.key}”, câu dài thêm một từ ở mỗi bước.`,
-    tips: [...v.tips, ...SENTENCE_TIPS.slice(0, 2)],
+    tips: v.tips,
   })),
 ].sort((a, b) => a.n - b.n);
 
